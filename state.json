@@ -864,7 +864,7 @@
    "fails": 0
   },
   "HouseHunting": {
-   "empty": 5,
+   "empty": 6,
    "fails": 0
   },
   "Interhouse Utrecht": {
@@ -884,12 +884,12 @@
    "fails": 0
   },
   "Merwede": {
-   "empty": 0,
+   "empty": 1,
    "fails": 0
   },
   "Neubau-Mietprojekte": {
    "empty": 0,
-   "fails": 0
+   "fails": 1
   },
   "Rotsvast": {
    "empty": 0,
