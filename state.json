@@ -96,6 +96,7 @@
   "https://ikwilhuren.nu/object/utrecht-3531ck-34-c-kanaalstraat-40c6c0e2305b43cd03d59bf58903212a",
   "https://ikwilhuren.nu/object/utrecht-3533cz-24-shakespearehof-f08f29b71c24079ba6b5a9973fee544c",
   "https://ikwilhuren.nu/object/utrecht-3533jc-195-schonberglaan-b6ee17c63a926f7991fe7545c1baef49",
+  "https://ikwilhuren.nu/object/utrecht-3533jz-191-rachmaninoffplantsoen-78280fbc9e3e3e0c5dbab7b17816732e",
   "https://ikwilhuren.nu/object/utrecht-3533jz-222-rachmaninoffplantsoen-937faa460edefdd5acd2949a81116ca0",
   "https://ikwilhuren.nu/object/utrecht-3543ec-325-musicallaan-8d271c992501edcd70bbb1cc62e4698f",
   "https://ikwilhuren.nu/object/utrecht-3543eh-20-lloyd-webberhof-0e0ff8c6d0251ac9aa029f40dd7465b5",
@@ -293,6 +294,7 @@
   "18 spinozaweg": "2026-11-29",
   "181 2 eerste muntmeesterslaan": "2026-11-29",
   "19 386 oudenoord": "2026-11-23",
+  "191 rachmaninoffplantsoen": "2026-11-29",
   "1915 25 dwarsligger": "2026-11-29",
   "1917 2 25 daalsedijk e": "2026-11-29",
   "1921 25 jo wüthrichlaan": "2026-11-29",
@@ -377,6 +379,14 @@
   "9875 galaxy tower": "2026-11-29"
  },
  "_funde": [
+  {
+   "facts": "1.186 € · 61 m² · 1 SZ",
+   "label": "Rachmaninoffplantsoen 191",
+   "source": "MVGM ikwilhuren",
+   "url": "https://ikwilhuren.nu/object/utrecht-3533jz-191-rachmaninoffplantsoen-78280fbc9e3e3e0c5dbab7b17816732e",
+   "verdict": "passt",
+   "when": "29.11. 23:12"
+  },
   {
    "facts": "3.250 € · 105 m² · 4 SZ",
    "label": "van der Mondestraat",
@@ -853,7 +863,7 @@
   },
   "Cartesius CAB/Samara": {
    "empty": 1,
-   "fails": 0
+   "fails": 1
   },
   "Cartesius Carmen": {
    "empty": 0,
@@ -864,7 +874,7 @@
    "fails": 0
   },
   "HouseHunting": {
-   "empty": 7,
+   "empty": 8,
    "fails": 0
   },
   "Interhouse Utrecht": {
@@ -877,7 +887,7 @@
   },
   "Makelaardij Stek": {
    "empty": 0,
-   "fails": 0
+   "fails": 1
   },
   "Melvin de Makelaar": {
    "empty": 0,
