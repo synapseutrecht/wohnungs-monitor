@@ -4,6 +4,14 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 30.11. 19:48 | nein: zu teuer | 2.075 € · 75 m² · 2 SZ | [Olof Palmelaan](https://www.rotsvast.nl/en/huren/olof-palmelaan-utrecht-h01602468145) | Rotsvast |
+| 30.11. 19:48 | nein: zu teuer | 2.295 € · 71 m² · 2 SZ | [Hartingstraat](https://www.rotsvast.nl/en/huren/hartingstraat-utrecht-h01602468139) | Rotsvast |
+| 30.11. 19:48 | nein: zu teuer | 2.195 € · 95 m² · 2 SZ | [Celsiuslaan](https://www.rotsvast.nl/en/huren/celsiuslaan-utrecht-h01602468129) | Rotsvast |
+| 30.11. 19:48 | nein: zu teuer | 1.995 € · 62 m² · 1 SZ | [Constant Erzeijstraat 8 A](https://www.bnsrentalservice.nl/en/listings/utrecht/constant-erzeijstraat-8-a/6b0d6b2edff87a0007578612) | B&S Rental Service |
+| 30.11. 19:48 | nein: zu teuer | 2.680 € · 64 m² · 2 SZ | [Korte Lauwerstraat](https://househunting.nl/en/woningaanbod/dc776299-1422-4110-a5ac-89fc2648179f-korte-lauwerstraat-utrecht-2) | HouseHunting |
+| 30.11. 19:48 | passt | 1.206 € · 50 m² · 1 SZ | [Nijenoord 67](https://ikwilhuren.nu/object/utrecht-3552as-67-nijenoord-3d8e7a87b607911c63407c0335de64ec) | MVGM ikwilhuren |
+| 30.11. 19:48 | nein: zu teuer | 1.445 € · 74 m² · 1 SZ | [Nijenoord 361](https://ikwilhuren.nu/object/utrecht-3552as-361-nijenoord-9dfc42059191e9e0bdc144e9e3832902) | MVGM ikwilhuren |
+| 30.11. 19:48 | nein: zu teuer | 1.995 € · 62 m² · 1 SZ | [Constant Erzeijstraat 8](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-679964-constant-erzeijstraat-8) | Vastgoed Nederland |
 | 29.11. 23:12 | passt | 1.186 € · 61 m² · 1 SZ | [Rachmaninoffplantsoen 191](https://ikwilhuren.nu/object/utrecht-3533jz-191-rachmaninoffplantsoen-78280fbc9e3e3e0c5dbab7b17816732e) | MVGM ikwilhuren |
 | 28.11. 16:18 | nein: zu teuer | 3.250 € · 105 m² · 4 SZ | [van der Mondestraat](https://interhouse.nl/en/vastgoed/huur/utrecht/woning/van-der-mondestraat) | Interhouse Utrecht |
 | 28.11. 01:11 | nein: zu teuer | 1.975 € · 84 m² · 3 SZ | [Spinozaweg](https://www.rotsvast.nl/en/huren/spinozaweg-utrecht-h01602468190) | Rotsvast |
