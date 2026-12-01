@@ -4,6 +4,7 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 01.12. 09:46 | passt | 1.200 € · 45 m² · 2 Zi. | [Kamer Appartement in te Huur Voor Studenten 2](https://www.vanderhuizen.com/huurwoningen/appartement-2-kamer/te-huur/utrecht-1/2-kamer-appartement-in-utrecht-te-huur-voor-studenten) | Van der Huizen |
 | 30.11. 19:48 | nein: zu teuer | 2.075 € · 75 m² · 2 SZ | [Olof Palmelaan](https://www.rotsvast.nl/en/huren/olof-palmelaan-utrecht-h01602468145) | Rotsvast |
 | 30.11. 19:48 | nein: zu teuer | 2.295 € · 71 m² · 2 SZ | [Hartingstraat](https://www.rotsvast.nl/en/huren/hartingstraat-utrecht-h01602468139) | Rotsvast |
 | 30.11. 19:48 | nein: zu teuer | 2.195 € · 95 m² · 2 SZ | [Celsiuslaan](https://www.rotsvast.nl/en/huren/celsiuslaan-utrecht-h01602468129) | Rotsvast |
