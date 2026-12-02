@@ -4,6 +4,16 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 02.12. 07:13 | nein: zu teuer | 1.300 € · 50 m² · 3 Zi. | [Jansveld 40 5](https://www.vanderhuizen.com/huurwoningen/appartement-3-kamer/te-huur/utrecht-1/jansveld-40-5) | Van der Huizen |
+| 02.12. 07:13 | passt | 1.050 € · 36 m² · 2 Zi. | [Mooi Appartement Op Top Locatie in Centrum](https://www.vanderhuizen.com/huurwoningen/appartement-2-kamer/te-huur/utrecht-1/mooi-appartement-op-top-locatie-in-centrum-utrecht) | Van der Huizen |
+| 02.12. 07:13 | passt | 940 € · 54 m² · 1 SZ | [Pahud de Mortangesdreef](https://househunting.nl/en/woningaanbod/e1e29a4b-c261-4ba3-b81c-57fcb7a365df-pahud-de-mortangesdreef-utrecht-2) | HouseHunting |
+| 02.12. 07:13 | nein: zu teuer | 2.292 € · 126 m² · 3 SZ | [Oldenburgerstraat 29](https://ikwilhuren.nu/object/utrecht-3573sj-29-oldenburgerstraat-61f2be334d57098a7a5ef0ed826d9ccd) | MVGM ikwilhuren |
+| 02.12. 07:13 | nein: zu teuer | 1.932 € · 122 m² · 3 SZ | [Cornelis Roobolstraat 44](https://ikwilhuren.nu/object/utrecht-3554bt-44-cornelis-roobolstraat-a488aa4cc068b9916a23582944e74efe) | MVGM ikwilhuren |
+| 02.12. 07:13 | passt | 986 € · 55 m² · 1 SZ | [Tussenbusstraat 34](https://ikwilhuren.nu/object/utrecht-3534bm-34-tussenbusstraat-29eefaacb86855772b921890f67b1841) | MVGM ikwilhuren |
+| 02.12. 07:13 | nein: zu teuer | 2.008 € · 101 m² · Zi. ? | [Rachmaninoffplantsoen 199](https://ikwilhuren.nu/object/utrecht-3533jz-199-rachmaninoffplantsoen-5255a729e69aeb62a9d6ba94bacf4762) | MVGM ikwilhuren |
+| 02.12. 07:13 | nein: zu teuer | 1.857 € · 79 m² · 2 SZ | [Korenschoofstraat 66](https://ikwilhuren.nu/object/utrecht-3513dg-66-korenschoofstraat-4cd80027b6106fbe85d5ae3b2c582255) | MVGM ikwilhuren |
+| 02.12. 07:13 | nein: zu teuer | 1.295 € · 66 m² · 1 SZ | [Voorstraat 83c](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-680381-voorstraat-83c) | Vastgoed Nederland |
+| 02.12. 07:13 | nein: zu teuer | 2.495 € · 70 m² · 2 SZ | [Iepstraat 11](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-680334-iepstraat-11) | Vastgoed Nederland |
 | 01.12. 09:46 | passt | 1.200 € · 45 m² · 2 Zi. | [Kamer Appartement in te Huur Voor Studenten 2](https://www.vanderhuizen.com/huurwoningen/appartement-2-kamer/te-huur/utrecht-1/2-kamer-appartement-in-utrecht-te-huur-voor-studenten) | Van der Huizen |
 | 30.11. 19:48 | nein: zu teuer | 2.075 € · 75 m² · 2 SZ | [Olof Palmelaan](https://www.rotsvast.nl/en/huren/olof-palmelaan-utrecht-h01602468145) | Rotsvast |
 | 30.11. 19:48 | nein: zu teuer | 2.295 € · 71 m² · 2 SZ | [Hartingstraat](https://www.rotsvast.nl/en/huren/hartingstraat-utrecht-h01602468139) | Rotsvast |
