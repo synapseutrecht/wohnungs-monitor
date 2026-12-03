@@ -4,6 +4,13 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 03.12. 08:51 | nein: zu teuer | 2.950 € · 111 m² · 3 SZ | [Dublinstraat 52](https://www.melvindemakelaar.nl/woningaanbod/huur/utrecht/dublinstraat-52-utrecht) | Melvin de Makelaar |
+| 03.12. 08:51 | nein: zu teuer, kein Schlafzimmer | 1.390 € · 45 m² · 1 Zi. | [Tolsteegsingel 44 2vz](https://www.bnsrentalservice.nl/en/listings/utrecht/tolsteegsingel-44-2vz/6b102a4adff87a0007f2f431) | B&S Rental Service |
+| 03.12. 08:51 | nein: zu teuer | 2.795 € · 114 m² · 3 SZ | [Burt Bacharachstraat](https://interhouse.nl/en/vastgoed/huur/utrecht/woning/burt-bacharachstraat) | Interhouse Utrecht |
+| 03.12. 08:51 | nein: zu teuer | 2.450 € · 55 m² · 1 SZ | [Kleinesingel](https://interhouse.nl/en/vastgoed/huur/utrecht/appartement/kleinesingel) | Interhouse Utrecht |
+| 03.12. 08:51 | nein: zu teuer | 1.633 € · 94 m² · 2 SZ | [C T Goylaan 89](https://ikwilhuren.nu/object/utrecht-3525ab-89-c-t-goylaan-7e19c4ba33ca35271238a4f61e9733fa) | MVGM ikwilhuren |
+| 03.12. 08:51 | nein: zu teuer | 1.749 € · 71 m² · 2 SZ | [Twellosebeeklaan 168](https://ikwilhuren.nu/object/utrecht-3521dv-168-twellosebeeklaan-784f4ad4bd0589a0e336be98698364c0) | MVGM ikwilhuren |
+| 03.12. 08:51 | nein: zu teuer | 2.295 € · 71 m² · 2 SZ | [Hartingstraat 232](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-680593-hartingstraat-232) | Vastgoed Nederland |
 | 02.12. 07:13 | nein: zu teuer | 1.300 € · 50 m² · 3 Zi. | [Jansveld 40 5](https://www.vanderhuizen.com/huurwoningen/appartement-3-kamer/te-huur/utrecht-1/jansveld-40-5) | Van der Huizen |
 | 02.12. 07:13 | passt | 1.050 € · 36 m² · 2 Zi. | [Mooi Appartement Op Top Locatie in Centrum](https://www.vanderhuizen.com/huurwoningen/appartement-2-kamer/te-huur/utrecht-1/mooi-appartement-op-top-locatie-in-centrum-utrecht) | Van der Huizen |
 | 02.12. 07:13 | passt | 940 € · 54 m² · 1 SZ | [Pahud de Mortangesdreef](https://househunting.nl/en/woningaanbod/e1e29a4b-c261-4ba3-b81c-57fcb7a365df-pahud-de-mortangesdreef-utrecht-2) | HouseHunting |
