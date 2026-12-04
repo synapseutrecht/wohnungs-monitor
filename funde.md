@@ -4,6 +4,19 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 04.12. 16:28 | Projekt | – | [Sluiting van de inschrijving 14 december 2026 om 12u](https://merwede.nl/woningaanbod/) | Merwede |
+| 04.12. 16:28 | nein: zu teuer | 1.882 € · 131 m² · 3 SZ | [Eerste Westerparklaan 55](https://ikwilhuren.nu/object/utrecht-3544vs-55-eerste-westerparklaan-0924e4ae852eac889de2e13f49a81720) | MVGM ikwilhuren |
+| 04.12. 16:28 | nein: zu teuer | 1.715 € · 110 m² · 2 SZ | [A Parkzichtlaan 336](https://ikwilhuren.nu/object/utrecht-3544mn-336-a-parkzichtlaan-0dcb0cdaa56f9cd1aeec45e28428679f) | MVGM ikwilhuren |
+| 04.12. 16:28 | nein: zu teuer | 1.801 € · 137 m² · Zi. ? | [Melissekade 34](https://ikwilhuren.nu/object/utrecht-3544ct-34-melissekade-2980a69b3492e10b0a47b9d1bc55cc9e) | MVGM ikwilhuren |
+| 04.12. 16:28 | nein: zu teuer | 1.841 € · 133 m² · 3 SZ | [Lloyd Webberhof 38](https://ikwilhuren.nu/object/utrecht-3543eh-38-lloyd-webberhof-1d9bc3506ebb2a4b0f993b3415b32ac4) | MVGM ikwilhuren |
+| 04.12. 16:28 | nein: zu teuer | 1.695 € · 109 m² · 2 SZ | [Musicallaan 277](https://ikwilhuren.nu/object/utrecht-3543ec-277-musicallaan-8d4ed5e737a6b1ba3f7a898c031dc48f) | MVGM ikwilhuren |
+| 04.12. 16:28 | nein: zu teuer | 1.593 € · 88 m² · 2 SZ | [Herbert Kawanstraat 2](https://ikwilhuren.nu/object/utrecht-3543bj-2-herbert-kawanstraat-61c9825b06c7f09b8b12cbb8d67339b2) | MVGM ikwilhuren |
+| 04.12. 16:28 | nein: zu teuer | 1.609 € · 64 m² · 2 SZ | [Zijdebalenstraat 35](https://ikwilhuren.nu/object/utrecht-3513dh-35-zijdebalenstraat-1cb7e404a9d2bffae9f5f4a21c50bf4f) | MVGM ikwilhuren |
+| 04.12. 16:28 | nein: zu teuer | 1.578 € · 67 m² · 2 SZ | [Korenschoofstraat 33](https://ikwilhuren.nu/object/utrecht-3513de-33-korenschoofstraat-0463c65f2f709d61cab0ddbd559ba9aa) | MVGM ikwilhuren |
+| 04.12. 16:28 | nein: zu teuer | 1.885 € · 79 m² · 2 SZ | [Valetonlaan 40e](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-681032-valetonlaan-40e) | Vastgoed Nederland |
+| 04.12. 16:28 | nein: zu teuer | 1.695 € · 75 m² · 2 SZ | [Valetonlaan 25](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-681031-valetonlaan-25) | Vastgoed Nederland |
+| 04.12. 16:27 | nein: zu teuer | 4.100 € · 152 m² · 4 SZ | [Molenwerfhof 20](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-680935-molenwerfhof-20) | Vastgoed Nederland |
+| 04.12. 16:27 | nein: zu teuer | 2.560 € · 69 m² · 1 SZ | [Perronlaan 232](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-680915-perronlaan-232) | Vastgoed Nederland |
 | 04.12. 07:49 | Projekt | – | [huurprijzen volgen begin januari](https://merwede.nl/woningaanbod/) | Merwede |
 | 04.12. 07:49 | Projekt | – | [binnenkort in verhuur](https://merwede.nl/woningaanbod/) | Merwede |
 | 04.12. 07:49 | Projekt | – | [63 vrije sector huur](https://merwede.nl/woningaanbod/) | Merwede |
