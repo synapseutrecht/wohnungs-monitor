@@ -4,6 +4,21 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 04.12. 07:49 | Projekt | – | [huurprijzen volgen begin januari](https://merwede.nl/woningaanbod/) | Merwede |
+| 04.12. 07:49 | Projekt | – | [binnenkort in verhuur](https://merwede.nl/woningaanbod/) | Merwede |
+| 04.12. 07:49 | Projekt | – | [63 vrije sector huur](https://merwede.nl/woningaanbod/) | Merwede |
+| 04.12. 07:49 | Projekt | – | [41 middenhuur](https://merwede.nl/woningaanbod/) | Merwede |
+| 04.12. 07:49 | Projekt | – | [104 huurappartementen: 41 middenhuur en 63 vrije sector](https://merwede.nl/woningaanbod/) | Merwede |
+| 04.12. 07:49 | nein: zu teuer | 1.950 € · 95 m² · 4 Zi. | [Vinkenlaan 21](https://365makelaardij.nl/en/wonen/vinkenlaan-21) | 365 Makelaardij |
+| 04.12. 07:49 | nein: kein Schlafzimmer | 650 € · 14 m² · 1 Zi. | [1e Dorpsstraat 18 B](https://365makelaardij.nl/en/wonen/1e-dorpsstraat-18-b) | 365 Makelaardij |
+| 04.12. 07:49 | nein: zu teuer | 2.350 € · 87 m² · 2 SZ | [Heemstedelaan](https://www.123wonen.nl/huur/utrecht/appartement/heemstedelaan-1934-25) | 123Wonen |
+| 04.12. 07:49 | nein: zu teuer | 1.558 € · 76 m² · 2 SZ | [Jan Wolkerssingel 133](https://ikwilhuren.nu/object/utrecht-3541aa-133-jan-wolkerssingel-6fb380203ecca0fb14f3552ec05db673) | MVGM ikwilhuren |
+| 04.12. 07:49 | nein: zu teuer, kein Schlafzimmer | 1.554 € · 82 m² · 0 SZ | [Neerlandiakade 38](https://ikwilhuren.nu/object/utrecht-3525bt-38-neerlandiakade-f82c50bcac2851f1adde4814c9a6830b) | MVGM ikwilhuren |
+| 04.12. 07:49 | nein: zu teuer | 1.350 € · 49 m² · 1 SZ | [Twellosebeeklaan 485](https://ikwilhuren.nu/object/utrecht-3521ds-485-twellosebeeklaan-0174c9f59e3847197c97e1a74287b197) | MVGM ikwilhuren |
+| 04.12. 07:49 | nein: zu teuer | 1.791 € · 65 m² · 2 SZ | [Eelderdiephof 97](https://ikwilhuren.nu/object/utrecht-3521dk-97-eelderdiephof-5ac60aaac993b884da745cf2f86a7e9a) | MVGM ikwilhuren |
+| 04.12. 07:49 | nein: zu teuer | 2.884 € · 154 m² · 3 SZ | [Vredenburgplein 36](https://ikwilhuren.nu/object/utrecht-3511wh-36-vredenburgplein-3e1b55331a4c80f51da32cfccb1a7f34) | MVGM ikwilhuren |
+| 04.12. 07:48 | nein: zu teuer | 2.700 € · 85 m² · 3 SZ | [St Jacobsstraat 301](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-680841-st-jacobsstraat-301) | Vastgoed Nederland |
+| 04.12. 07:48 | nein: zu teuer | 1.386 € · 74 m² · 2 SZ | [Euterpedreef 43](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-680840-euterpedreef-43) | Vastgoed Nederland |
 | 03.12. 08:51 | nein: zu teuer | 2.950 € · 111 m² · 3 SZ | [Dublinstraat 52](https://www.melvindemakelaar.nl/woningaanbod/huur/utrecht/dublinstraat-52-utrecht) | Melvin de Makelaar |
 | 03.12. 08:51 | nein: zu teuer, kein Schlafzimmer | 1.390 € · 45 m² · 1 Zi. | [Tolsteegsingel 44 2vz](https://www.bnsrentalservice.nl/en/listings/utrecht/tolsteegsingel-44-2vz/6b102a4adff87a0007f2f431) | B&S Rental Service |
 | 03.12. 08:51 | nein: zu teuer | 2.795 € · 114 m² · 3 SZ | [Burt Bacharachstraat](https://interhouse.nl/en/vastgoed/huur/utrecht/woning/burt-bacharachstraat) | Interhouse Utrecht |
