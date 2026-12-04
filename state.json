@@ -217,6 +217,7 @@
   "https://www.nieuwbouw-in-utrecht.nl/project/9875/galaxy-tower"
  ],
  "Rotsvast": [
+  "https://www.rotsvast.nl/en/huren/bekkerstraat-utrecht-h01600249",
   "https://www.rotsvast.nl/en/huren/burgemeester-reigerstraat-utrecht-h01601238",
   "https://www.rotsvast.nl/en/huren/celsiuslaan-utrecht-h01602468129",
   "https://www.rotsvast.nl/en/huren/hartingstraat-utrecht-h01602468139",
@@ -281,7 +282,9 @@
   "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-680915-perronlaan-232",
   "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-680935-molenwerfhof-20",
   "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-681031-valetonlaan-25",
-  "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-681032-valetonlaan-40e"
+  "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-681032-valetonlaan-40e",
+  "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-681099-vlindersingel-251",
+  "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-681103-bekkerstraat-10"
  ],
  "Vesteda Utrecht": [
   "0 Houses",
@@ -313,6 +316,7 @@
   "https://your-house.nl/woningaanbod/huur/utrecht/perronlaan/230",
   "https://your-house.nl/woningaanbod/huur/utrecht/perronlaan/232",
   "https://your-house.nl/woningaanbod/huur/utrecht/st-jacobsstraat/301",
+  "https://your-house.nl/woningaanbod/huur/utrecht/vlindersingel/251",
   "https://your-house.nl/woningaanbod/huur/utrecht/voorstraat/83-c",
   "https://your-house.nl/woningaanbod/huur/utrecht/weerdsingel-o-z/51-d",
   "https://your-house.nl/woningaanbod/huur/utrecht/weerdsingel-o-z/51-f",
@@ -341,6 +345,7 @@
   "1 hebe kohlbruggeweg": "2026-12-04",
   "1 plantenkaspad": "2026-12-02",
   "10 13 jagerskade": "2026-11-29",
+  "10 bekkerstraat": "2026-12-04",
   "10 twellosebeeklaan": "2026-11-29",
   "105 erroll garnerstraat": "2026-11-27",
   "11 iepstraat": "2026-12-04",
@@ -406,6 +411,7 @@
   "232 perronlaan": "2026-12-04",
   "24 shakespearehof": "2026-11-19",
   "25 valetonlaan": "2026-12-04",
+  "251 vlindersingel": "2026-12-04",
   "260 wageningseberg": "2026-12-04",
   "277 musicallaan": "2026-12-04",
   "29 oldenburgerstraat": "2026-12-02",
@@ -484,6 +490,30 @@
   "9875 galaxy tower": "2026-12-04"
  },
  "_funde": [
+  {
+   "facts": "2.295 € · 56 m² · 1 SZ",
+   "label": "Bekkerstraat",
+   "source": "Rotsvast",
+   "url": "https://www.rotsvast.nl/en/huren/bekkerstraat-utrecht-h01600249",
+   "verdict": "nein: zu teuer, kein Schlafzimmer",
+   "when": "04.12. 23:42"
+  },
+  {
+   "facts": "2.295 € · 56 m² · 1 SZ",
+   "label": "Bekkerstraat 10",
+   "source": "Vastgoed Nederland",
+   "url": "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-681103-bekkerstraat-10",
+   "verdict": "nein: zu teuer",
+   "when": "04.12. 23:42"
+  },
+  {
+   "facts": "2.495 € · 138 m² · 4 SZ",
+   "label": "Vlindersingel 251",
+   "source": "Vastgoed Nederland",
+   "url": "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-681099-vlindersingel-251",
+   "verdict": "nein: zu teuer",
+   "when": "04.12. 23:42"
+  },
   {
    "facts": "–",
    "label": "Sluiting van de inschrijving 14 december 2026 om 12u",
@@ -1400,7 +1430,7 @@
   },
   "Cartesius CAB/Samara": {
    "empty": 3,
-   "fails": 3
+   "fails": 4
   },
   "Cartesius Carmen": {
    "empty": 0,
@@ -1411,7 +1441,7 @@
    "fails": 0
   },
   "HouseHunting": {
-   "empty": 3,
+   "empty": 4,
    "fails": 0
   },
   "Interhouse Utrecht": {
@@ -1424,7 +1454,7 @@
   },
   "Makelaardij Stek": {
    "empty": 0,
-   "fails": 7
+   "fails": 8
   },
   "Melvin de Makelaar": {
    "empty": 0,
@@ -1439,7 +1469,7 @@
    "fails": 0
   },
   "Rotsvast": {
-   "empty": 3,
+   "empty": 0,
    "fails": 0
   },
   "Van der Huizen": {

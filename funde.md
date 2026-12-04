@@ -4,6 +4,9 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 04.12. 23:42 | nein: zu teuer, kein Schlafzimmer | 2.295 € · 56 m² · 1 SZ | [Bekkerstraat](https://www.rotsvast.nl/en/huren/bekkerstraat-utrecht-h01600249) | Rotsvast |
+| 04.12. 23:42 | nein: zu teuer | 2.295 € · 56 m² · 1 SZ | [Bekkerstraat 10](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-681103-bekkerstraat-10) | Vastgoed Nederland |
+| 04.12. 23:42 | nein: zu teuer | 2.495 € · 138 m² · 4 SZ | [Vlindersingel 251](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-681099-vlindersingel-251) | Vastgoed Nederland |
 | 04.12. 16:28 | Projekt | – | [Sluiting van de inschrijving 14 december 2026 om 12u](https://merwede.nl/woningaanbod/) | Merwede |
 | 04.12. 16:28 | nein: zu teuer | 1.882 € · 131 m² · 3 SZ | [Eerste Westerparklaan 55](https://ikwilhuren.nu/object/utrecht-3544vs-55-eerste-westerparklaan-0924e4ae852eac889de2e13f49a81720) | MVGM ikwilhuren |
 | 04.12. 16:28 | nein: zu teuer | 1.715 € · 110 m² · 2 SZ | [A Parkzichtlaan 336](https://ikwilhuren.nu/object/utrecht-3544mn-336-a-parkzichtlaan-0dcb0cdaa56f9cd1aeec45e28428679f) | MVGM ikwilhuren |
