@@ -4,6 +4,7 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 05.12. 16:25 | nein: zu teuer | 2.250 € · 89 m² · 4 Zi. | [Menno van Coehoornstraat 13](https://365makelaardij.nl/en/wonen/menno-van-coehoornstraat-13) | 365 Makelaardij |
 | 04.12. 23:42 | nein: zu teuer, kein Schlafzimmer | 2.295 € · 56 m² · 1 SZ | [Bekkerstraat](https://www.rotsvast.nl/en/huren/bekkerstraat-utrecht-h01600249) | Rotsvast |
 | 04.12. 23:42 | nein: zu teuer | 2.295 € · 56 m² · 1 SZ | [Bekkerstraat 10](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-681103-bekkerstraat-10) | Vastgoed Nederland |
 | 04.12. 23:42 | nein: zu teuer | 2.495 € · 138 m² · 4 SZ | [Vlindersingel 251](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-681099-vlindersingel-251) | Vastgoed Nederland |
