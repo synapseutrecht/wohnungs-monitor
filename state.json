@@ -405,7 +405,7 @@
   "2 wageningseberg": "2026-12-05",
   "20 lloyd webberhof": "2026-11-27",
   "20 molenwerfhof": "2026-12-05",
-  "21 vinkenlaan": "2026-12-04",
+  "21 vinkenlaan": "2026-12-05",
   "222 rachmaninoffplantsoen": "2026-11-27",
   "23 bb oudwijk": "2026-11-29",
   "230 perronlaan": "2026-12-05",
@@ -489,7 +489,7 @@
   "90 c madridstraat": "2026-11-24",
   "94 rijndreef vader": "2026-11-26",
   "97 eelderdiephof": "2026-12-04",
-  "9875 galaxy tower": "2026-12-04"
+  "9875 galaxy tower": "2026-12-05"
  },
  "_funde": [
   {
@@ -1440,7 +1440,7 @@
   },
   "Cartesius CAB/Samara": {
    "empty": 3,
-   "fails": 5
+   "fails": 6
   },
   "Cartesius Carmen": {
    "empty": 0,
@@ -1451,7 +1451,7 @@
    "fails": 0
   },
   "HouseHunting": {
-   "empty": 5,
+   "empty": 6,
    "fails": 0
   },
   "Interhouse Utrecht": {
@@ -1464,7 +1464,7 @@
   },
   "Makelaardij Stek": {
    "empty": 0,
-   "fails": 9
+   "fails": 10
   },
   "Melvin de Makelaar": {
    "empty": 0,
@@ -1476,7 +1476,7 @@
   },
   "Neubau-Mietprojekte": {
    "empty": 0,
-   "fails": 1
+   "fails": 0
   },
   "Rotsvast": {
    "empty": 0,
