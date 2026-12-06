@@ -4,6 +4,7 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 06.12. 16:26 | nein: zu teuer | 1.600 € · 65 m² · 2 SZ | [te Huur Ruim 3 Kamerappartement in Hartje](https://www.vanderhuizen.com/huurwoningen/appartement-3-kamer/te-huur/utrecht-1/centrum/te-huur-ruim-3-kamerappartement-in-hartje-utrecht) | Van der Huizen |
 | 05.12. 16:25 | nein: zu teuer | 2.250 € · 89 m² · 4 Zi. | [Menno van Coehoornstraat 13](https://365makelaardij.nl/en/wonen/menno-van-coehoornstraat-13) | 365 Makelaardij |
 | 04.12. 23:42 | nein: zu teuer, kein Schlafzimmer | 2.295 € · 56 m² · 1 SZ | [Bekkerstraat](https://www.rotsvast.nl/en/huren/bekkerstraat-utrecht-h01600249) | Rotsvast |
 | 04.12. 23:42 | nein: zu teuer | 2.295 € · 56 m² · 1 SZ | [Bekkerstraat 10](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-681103-bekkerstraat-10) | Vastgoed Nederland |
