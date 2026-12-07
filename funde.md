@@ -4,6 +4,11 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 07.12. 19:51 | nein: zu teuer | 2.950 € · 158 m² · 5 SZ | [Cremerplein](https://www.rotsvast.nl/en/huren/cremerplein-utrecht-h01602468092) | Rotsvast |
+| 07.12. 19:51 | nein: zu teuer | 3.750 € · 206 m² · 5 SZ | [Athenestraat](https://www.123wonen.nl/huur/utrecht/overige/athenestraat-1935-25) | 123Wonen |
+| 07.12. 19:51 | nein: kein Schlafzimmer | 891 € · 20 m² · 1 SZ | [Koekoekstraat 31j](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-681285-koekoekstraat-31j) | Vastgoed Nederland |
+| 07.12. 19:51 | nein: zu teuer | 2.345 € · 80 m² · 3 SZ | [Tannhauserdreef 386](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-681270-tannhauserdreef-386) | Vastgoed Nederland |
+| 07.12. 19:51 | nein: zu teuer | 2.950 € · 158 m² · 5 SZ | [Cremerplein 55](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-681259-cremerplein-55) | Vastgoed Nederland |
 | 06.12. 16:26 | nein: zu teuer | 1.600 € · 65 m² · 2 SZ | [te Huur Ruim 3 Kamerappartement in Hartje](https://www.vanderhuizen.com/huurwoningen/appartement-3-kamer/te-huur/utrecht-1/centrum/te-huur-ruim-3-kamerappartement-in-hartje-utrecht) | Van der Huizen |
 | 05.12. 16:25 | nein: zu teuer | 2.250 € · 89 m² · 4 Zi. | [Menno van Coehoornstraat 13](https://365makelaardij.nl/en/wonen/menno-van-coehoornstraat-13) | 365 Makelaardij |
 | 04.12. 23:42 | nein: zu teuer, kein Schlafzimmer | 2.295 € · 56 m² · 1 SZ | [Bekkerstraat](https://www.rotsvast.nl/en/huren/bekkerstraat-utrecht-h01600249) | Rotsvast |
