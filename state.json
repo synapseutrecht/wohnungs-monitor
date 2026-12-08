@@ -225,7 +225,9 @@
   "https://www.rotsvast.nl/en/huren/cremerplein-utrecht-h01602468092",
   "https://www.rotsvast.nl/en/huren/hartingstraat-utrecht-h01602468139",
   "https://www.rotsvast.nl/en/huren/linschotensingel-utrecht-h01602467971",
+  "https://www.rotsvast.nl/en/huren/londenstraat-utrecht-h01602467503",
   "https://www.rotsvast.nl/en/huren/olof-palmelaan-utrecht-h01602468145",
+  "https://www.rotsvast.nl/en/huren/oudenoord-utrecht-h01602467719",
   "https://www.rotsvast.nl/en/huren/rooseveltlaan-utrecht-h01602467916",
   "https://www.rotsvast.nl/en/huren/spinozaweg-utrecht-h01602468190",
   "https://www.rotsvast.nl/en/huren/vredenburg-utrecht-h01602467720",
@@ -291,7 +293,8 @@
   "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-681103-bekkerstraat-10",
   "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-681259-cremerplein-55",
   "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-681270-tannhauserdreef-386",
-  "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-681285-koekoekstraat-31j"
+  "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-681285-koekoekstraat-31j",
+  "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-681454-londenstraat-50"
  ],
  "Vesteda Utrecht": [
   "0 Houses",
@@ -467,6 +470,7 @@
   "44 cornelis roobolstraat": "2026-12-02",
   "485 twellosebeeklaan": "2026-12-04",
   "5 jansdam": "2026-11-19",
+  "50 londenstraat": "2026-12-08",
   "51 d weerdsingel": "2026-11-25",
   "51 f weerdsingel": "2026-12-04",
   "51 new yorkdreef": "2026-12-08",
@@ -504,6 +508,30 @@
   "9875 galaxy tower": "2026-12-08"
  },
  "_funde": [
+  {
+   "facts": "1.965 € · 52 m² · 1 SZ",
+   "label": "Oudenoord",
+   "source": "Rotsvast",
+   "url": "https://www.rotsvast.nl/en/huren/oudenoord-utrecht-h01602467719",
+   "verdict": "nein: zu teuer, kein Schlafzimmer",
+   "when": "08.12. 19:57"
+  },
+  {
+   "facts": "2.350 € · 74 m² · 2 SZ",
+   "label": "Londenstraat",
+   "source": "Rotsvast",
+   "url": "https://www.rotsvast.nl/en/huren/londenstraat-utrecht-h01602467503",
+   "verdict": "nein: zu teuer",
+   "when": "08.12. 19:57"
+  },
+  {
+   "facts": "2.350 € · 74 m² · 2 SZ",
+   "label": "Londenstraat 50",
+   "source": "Vastgoed Nederland",
+   "url": "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-681454-londenstraat-50",
+   "verdict": "nein: zu teuer",
+   "when": "08.12. 19:57"
+  },
   {
    "facts": "2.950 € · 158 m² · 5 SZ",
    "label": "Cremerplein",
@@ -1500,7 +1528,7 @@
   },
   "Cartesius CAB/Samara": {
    "empty": 3,
-   "fails": 10
+   "fails": 11
   },
   "Cartesius Carmen": {
    "empty": 0,
@@ -1511,7 +1539,7 @@
    "fails": 0
   },
   "HouseHunting": {
-   "empty": 10,
+   "empty": 11,
    "fails": 0
   },
   "Interhouse Utrecht": {
@@ -1519,12 +1547,12 @@
    "fails": 0
   },
   "MVGM ikwilhuren": {
-   "empty": 2,
+   "empty": 3,
    "fails": 0
   },
   "Makelaardij Stek": {
    "empty": 0,
-   "fails": 14
+   "fails": 15
   },
   "Melvin de Makelaar": {
    "empty": 0,

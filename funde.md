@@ -4,6 +4,9 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 08.12. 19:57 | nein: zu teuer, kein Schlafzimmer | 1.965 € · 52 m² · 1 SZ | [Oudenoord](https://www.rotsvast.nl/en/huren/oudenoord-utrecht-h01602467719) | Rotsvast |
+| 08.12. 19:57 | nein: zu teuer | 2.350 € · 74 m² · 2 SZ | [Londenstraat](https://www.rotsvast.nl/en/huren/londenstraat-utrecht-h01602467503) | Rotsvast |
+| 08.12. 19:57 | nein: zu teuer | 2.350 € · 74 m² · 2 SZ | [Londenstraat 50](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-681454-londenstraat-50) | Vastgoed Nederland |
 | 07.12. 19:51 | nein: zu teuer | 2.950 € · 158 m² · 5 SZ | [Cremerplein](https://www.rotsvast.nl/en/huren/cremerplein-utrecht-h01602468092) | Rotsvast |
 | 07.12. 19:51 | nein: zu teuer | 3.750 € · 206 m² · 5 SZ | [Athenestraat](https://www.123wonen.nl/huur/utrecht/overige/athenestraat-1935-25) | 123Wonen |
 | 07.12. 19:51 | nein: kein Schlafzimmer | 891 € · 20 m² · 1 SZ | [Koekoekstraat 31j](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-681285-koekoekstraat-31j) | Vastgoed Nederland |
