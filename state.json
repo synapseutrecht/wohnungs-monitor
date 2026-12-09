@@ -447,7 +447,7 @@
   "336 a parkzichtlaan": "2026-12-06",
   "34 burgemeester reigerstraat": "2026-12-04",
   "34 c kanaalstraat": "2026-11-29",
-  "34 d effenstraat justus": "2026-12-01",
+  "34 d effenstraat justus": "2026-12-09",
   "34 melissekade": "2026-12-06",
   "34 tussenbusstraat": "2026-12-03",
   "35 adolf b mayerlaan professor": "2026-11-29",
@@ -1528,7 +1528,7 @@
   },
   "Cartesius CAB/Samara": {
    "empty": 3,
-   "fails": 12
+   "fails": 13
   },
   "Cartesius Carmen": {
    "empty": 0,
@@ -1539,7 +1539,7 @@
    "fails": 0
   },
   "HouseHunting": {
-   "empty": 12,
+   "empty": 13,
    "fails": 0
   },
   "Interhouse Utrecht": {
@@ -1547,12 +1547,12 @@
    "fails": 0
   },
   "MVGM ikwilhuren": {
-   "empty": 4,
+   "empty": 5,
    "fails": 0
   },
   "Makelaardij Stek": {
    "empty": 0,
-   "fails": 16
+   "fails": 17
   },
   "Melvin de Makelaar": {
    "empty": 0,
