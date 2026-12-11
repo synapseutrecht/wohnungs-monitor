@@ -4,6 +4,13 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 12.12. 00:05 | nein: zu teuer | 1.299 € · 100 m² · 4 Zi. | [van Heuven Goedhartlaan 103](https://365makelaardij.nl/en/wonen/van-heuven-goedhartlaan-103) | 365 Makelaardij |
+| 12.12. 00:05 | nein: kein Schlafzimmer | 681 € · 45 m² · 1 Zi. | [van Bijnkershoeklaan 84](https://365makelaardij.nl/en/wonen/van-bijnkershoeklaan-84) | 365 Makelaardij |
+| 12.12. 00:05 | nein: kein Schlafzimmer | 722 € · 30 m² · 1 SZ | [Kerkstraat 1b Zwolle 2](https://365makelaardij.nl/en/wonen/kerkstraat-1b-zwolle-2) | 365 Makelaardij |
+| 12.12. 00:05 | nein: zu teuer | 1.836 € · 115 m² · 1 SZ | [Louis Armstronglaan 356](https://ikwilhuren.nu/object/utrecht-3543eb-356-louis-armstronglaan-89fc2c8feda2e3046816991bdd2067ed) | MVGM ikwilhuren |
+| 12.12. 00:05 | passt | 1.190 € · 74 m² · 2 SZ | [Cab Rondom 81](https://ikwilhuren.nu/object/utrecht-3534bj-81-cab-rondom-8aadeeefe5c05998efeaf085becc66b7) | MVGM ikwilhuren |
+| 12.12. 00:05 | nein: zu teuer | 1.553 € · 66 m² · 1 SZ | [Korenschoofstraat 153](https://ikwilhuren.nu/object/utrecht-3513de-153-korenschoofstraat-107f0417e515616e56d7b61f827137a6) | MVGM ikwilhuren |
+| 12.12. 00:05 | nein: zu teuer | 2.250 € · 75 m² · 1 SZ | [Marnixlaan 284](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-681950-marnixlaan-284) | Vastgoed Nederland |
 | 11.12. 03:28 | nein: zu teuer | 2.495 € · 92 m² · 2 SZ | [Cervanteslaan 7](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-681861-cervanteslaan-7) | Vastgoed Nederland |
 | 08.12. 19:57 | nein: zu teuer, kein Schlafzimmer | 1.965 € · 52 m² · 1 SZ | [Oudenoord](https://www.rotsvast.nl/en/huren/oudenoord-utrecht-h01602467719) | Rotsvast |
 | 08.12. 19:57 | nein: zu teuer | 2.350 € · 74 m² · 2 SZ | [Londenstraat](https://www.rotsvast.nl/en/huren/londenstraat-utrecht-h01602467503) | Rotsvast |
