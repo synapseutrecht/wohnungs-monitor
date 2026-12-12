@@ -86,7 +86,8 @@
   "https://househunting.nl/en/woningaanbod/d6c08bc4-d2e1-4071-9032-14d4ac8aa9fa-laan-van-chartroise-utrecht-2",
   "https://househunting.nl/en/woningaanbod/dc776299-1422-4110-a5ac-89fc2648179f-korte-lauwerstraat-utrecht-2",
   "https://househunting.nl/en/woningaanbod/e1e29a4b-c261-4ba3-b81c-57fcb7a365df-pahud-de-mortangesdreef-utrecht-2",
-  "https://househunting.nl/en/woningaanbod/e7ade7a0-855b-48e0-82eb-c492d922a2e7-ella-fitzgeraldplein-utrecht-2"
+  "https://househunting.nl/en/woningaanbod/e7ade7a0-855b-48e0-82eb-c492d922a2e7-ella-fitzgeraldplein-utrecht-2",
+  "https://househunting.nl/en/woningaanbod/f5f63ad1-0bcf-41c2-bd59-9f271ac42040-korte-lauwerstraat-utrecht-2"
  ],
  "Interhouse Utrecht": [
   "https://interhouse.nl/en/vastgoed/huur/utrecht/appartement/arthur-van-schendelstraat",
@@ -95,9 +96,11 @@
   "https://interhouse.nl/en/vastgoed/huur/utrecht/appartement/hogelanden-w-z",
   "https://interhouse.nl/en/vastgoed/huur/utrecht/appartement/kleinesingel",
   "https://interhouse.nl/en/vastgoed/huur/utrecht/appartement/parijsboulevard",
+  "https://interhouse.nl/en/vastgoed/huur/utrecht/appartement/parijsboulevard-2",
   "https://interhouse.nl/en/vastgoed/huur/utrecht/appartement/royaards-van-den-hamkade",
   "https://interhouse.nl/en/vastgoed/huur/utrecht/appartement/westerdijk",
   "https://interhouse.nl/en/vastgoed/huur/utrecht/woning/burt-bacharachstraat",
+  "https://interhouse.nl/en/vastgoed/huur/utrecht/woning/hoendiepstraat",
   "https://interhouse.nl/en/vastgoed/huur/utrecht/woning/van-der-mondestraat"
  ],
  "MVGM ikwilhuren": [
@@ -422,9 +425,10 @@
   "2 ella fitzgeraldplein": "2026-11-20",
   "2 herbert kawanstraat": "2026-12-06",
   "2 janshovenstraat st": "2026-12-04",
-  "2 korte lauwerstraat": "2026-12-01",
+  "2 korte lauwerstraat": "2026-12-12",
   "2 mortangesdreef pahud": "2026-12-02",
   "2 oudekamp": "2026-12-04",
+  "2 parijsboulevard": "2026-12-12",
   "2 speijkstraat": "2026-12-12",
   "2 wageningseberg": "2026-12-12",
   "20 lloyd webberhof": "2026-11-27",
@@ -526,6 +530,22 @@
   "9875 galaxy tower": "2026-12-12"
  },
  "_funde": [
+  {
+   "facts": "2.595 € · 118 m² · 4 SZ",
+   "label": "Hoendiepstraat",
+   "source": "Interhouse Utrecht",
+   "url": "https://interhouse.nl/en/vastgoed/huur/utrecht/woning/hoendiepstraat",
+   "verdict": "nein: zu teuer",
+   "when": "12.12. 22:51"
+  },
+  {
+   "facts": "2.750 € · 117 m² · 3 SZ",
+   "label": "Parijsboulevard 2",
+   "source": "Interhouse Utrecht",
+   "url": "https://interhouse.nl/en/vastgoed/huur/utrecht/appartement/parijsboulevard-2",
+   "verdict": "nein: zu teuer",
+   "when": "12.12. 22:51"
+  },
   {
    "facts": "1.299 € · 100 m² · 4 Zi.",
    "label": "van Heuven Goedhartlaan 103",
@@ -1610,7 +1630,7 @@
   },
   "Cartesius CAB/Samara": {
    "empty": 3,
-   "fails": 16
+   "fails": 17
   },
   "Cartesius Carmen": {
    "empty": 0,
@@ -1621,7 +1641,7 @@
    "fails": 0
   },
   "HouseHunting": {
-   "empty": 16,
+   "empty": 0,
    "fails": 0
   },
   "Interhouse Utrecht": {
@@ -1634,7 +1654,7 @@
   },
   "Makelaardij Stek": {
    "empty": 0,
-   "fails": 20
+   "fails": 21
   },
   "Melvin de Makelaar": {
    "empty": 0,
@@ -1649,7 +1669,7 @@
    "fails": 0
   },
   "Rotsvast": {
-   "empty": 2,
+   "empty": 3,
    "fails": 0
   },
   "Van der Huizen": {

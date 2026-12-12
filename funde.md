@@ -4,6 +4,8 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 12.12. 22:51 | nein: zu teuer | 2.595 € · 118 m² · 4 SZ | [Hoendiepstraat](https://interhouse.nl/en/vastgoed/huur/utrecht/woning/hoendiepstraat) | Interhouse Utrecht |
+| 12.12. 22:51 | nein: zu teuer | 2.750 € · 117 m² · 3 SZ | [Parijsboulevard 2](https://interhouse.nl/en/vastgoed/huur/utrecht/appartement/parijsboulevard-2) | Interhouse Utrecht |
 | 12.12. 00:05 | nein: zu teuer | 1.299 € · 100 m² · 4 Zi. | [van Heuven Goedhartlaan 103](https://365makelaardij.nl/en/wonen/van-heuven-goedhartlaan-103) | 365 Makelaardij |
 | 12.12. 00:05 | nein: kein Schlafzimmer | 681 € · 45 m² · 1 Zi. | [van Bijnkershoeklaan 84](https://365makelaardij.nl/en/wonen/van-bijnkershoeklaan-84) | 365 Makelaardij |
 | 12.12. 00:05 | nein: kein Schlafzimmer | 722 € · 30 m² · 1 SZ | [Kerkstraat 1b Zwolle 2](https://365makelaardij.nl/en/wonen/kerkstraat-1b-zwolle-2) | 365 Makelaardij |
