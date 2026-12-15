@@ -4,6 +4,9 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 15.12. 08:03 | nein: kein Schlafzimmer | 800 € · ? m² · 1 Zi. | [te Huur Voor 2 Studenten Leuke Studio Gelegen aan de Rapenbu…](https://www.vanderhuizen.com/huurwoningen/studio/te-huur/utrecht-1/te-huur-voor-2-studenten-leuke-studio-gelegen-aan-de-rapenburchdreef-te-utrecht) | Van der Huizen |
+| 15.12. 08:03 | nein: zu teuer | 2.600 € · 87 m² · 2 SZ | [Vredenburg 70](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682391-vredenburg-70) | Vastgoed Nederland |
+| 15.12. 08:03 | nein: kein Schlafzimmer, nur Studierende | 728 € · 30 m² · 1 SZ | [C van Maasdijkstraat 78 3](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682378-c-van-maasdijkstraat-78-3) | Vastgoed Nederland |
 | 13.12. 22:08 | nein: kein Schlafzimmer | 865 € · 68 m² · 1 Zi. | [van Bijnkershoeklaan 94](https://365makelaardij.nl/en/wonen/van-bijnkershoeklaan-94) | 365 Makelaardij |
 | 12.12. 22:51 | nein: zu teuer | 2.595 € · 118 m² · 4 SZ | [Hoendiepstraat](https://interhouse.nl/en/vastgoed/huur/utrecht/woning/hoendiepstraat) | Interhouse Utrecht |
 | 12.12. 22:51 | nein: zu teuer | 2.750 € · 117 m² · 3 SZ | [Parijsboulevard 2](https://interhouse.nl/en/vastgoed/huur/utrecht/appartement/parijsboulevard-2) | Interhouse Utrecht |
