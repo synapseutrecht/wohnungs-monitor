@@ -4,6 +4,10 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 16.12. 03:55 | nein: zu teuer | 2.000 € · 87 m² · 2 SZ | [Heemstedelaan](https://www.123wonen.nl/huur/utrecht/appartement/heemstedelaan-1939-25) | 123Wonen |
+| 16.12. 03:55 | passt | 1.178 € · 44 m² · 1 SZ | [van Sijpesteijnkade 395](https://ikwilhuren.nu/object/utrecht-3521ah-395-van-sijpesteijnkade-492fe6d7756dd50aab9ecc362ce8dea8) | MVGM ikwilhuren |
+| 16.12. 03:55 | nein: zu teuer | 2.100 € · 70 m² · 2 SZ | [Arthur van Schendelstraat 699](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682547-arthur-van-schendelstraat-699) | Vastgoed Nederland |
+| 16.12. 03:55 | nein: zu teuer | 2.990 € · 104 m² · 3 SZ | [Jan Pieterszoon Coenstraat 77](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682523-jan-pieterszoon-coenstraat-77) | Vastgoed Nederland |
 | 15.12. 08:03 | nein: kein Schlafzimmer | 800 € · ? m² · 1 Zi. | [te Huur Voor 2 Studenten Leuke Studio Gelegen aan de Rapenbu…](https://www.vanderhuizen.com/huurwoningen/studio/te-huur/utrecht-1/te-huur-voor-2-studenten-leuke-studio-gelegen-aan-de-rapenburchdreef-te-utrecht) | Van der Huizen |
 | 15.12. 08:03 | nein: zu teuer | 2.600 € · 87 m² · 2 SZ | [Vredenburg 70](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682391-vredenburg-70) | Vastgoed Nederland |
 | 15.12. 08:03 | nein: kein Schlafzimmer, nur Studierende | 728 € · 30 m² · 1 SZ | [C van Maasdijkstraat 78 3](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682378-c-van-maasdijkstraat-78-3) | Vastgoed Nederland |
