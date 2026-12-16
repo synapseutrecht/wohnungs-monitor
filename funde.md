@@ -4,6 +4,8 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 16.12. 17:54 | nein: zu teuer | 1.256 € · 58 m² · 1 SZ | [Nijenoord 45](https://ikwilhuren.nu/object/utrecht-3552as-45-nijenoord-275fc902bd7c06b12c600b404396499c) | MVGM ikwilhuren |
+| 16.12. 17:54 | nein: zu teuer | 1.275 € · 66 m² · 2 SZ | [Europaplein 1226](https://ikwilhuren.nu/object/utrecht-3526wz-1226-europaplein-e51065b2228798dd911d2d02895764b0) | MVGM ikwilhuren |
 | 16.12. 03:55 | nein: zu teuer | 2.000 € · 87 m² · 2 SZ | [Heemstedelaan](https://www.123wonen.nl/huur/utrecht/appartement/heemstedelaan-1939-25) | 123Wonen |
 | 16.12. 03:55 | passt | 1.178 € · 44 m² · 1 SZ | [van Sijpesteijnkade 395](https://ikwilhuren.nu/object/utrecht-3521ah-395-van-sijpesteijnkade-492fe6d7756dd50aab9ecc362ce8dea8) | MVGM ikwilhuren |
 | 16.12. 03:55 | nein: zu teuer | 2.100 € · 70 m² · 2 SZ | [Arthur van Schendelstraat 699](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682547-arthur-van-schendelstraat-699) | Vastgoed Nederland |

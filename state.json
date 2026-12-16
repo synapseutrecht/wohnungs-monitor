@@ -127,6 +127,7 @@
   "https://ikwilhuren.nu/object/utrecht-3521dv-168-twellosebeeklaan-784f4ad4bd0589a0e336be98698364c0",
   "https://ikwilhuren.nu/object/utrecht-3525ab-89-c-t-goylaan-7e19c4ba33ca35271238a4f61e9733fa",
   "https://ikwilhuren.nu/object/utrecht-3525bt-38-neerlandiakade-f82c50bcac2851f1adde4814c9a6830b",
+  "https://ikwilhuren.nu/object/utrecht-3526wz-1226-europaplein-e51065b2228798dd911d2d02895764b0",
   "https://ikwilhuren.nu/object/utrecht-3531ck-34-c-kanaalstraat-40c6c0e2305b43cd03d59bf58903212a",
   "https://ikwilhuren.nu/object/utrecht-3533cz-24-shakespearehof-f08f29b71c24079ba6b5a9973fee544c",
   "https://ikwilhuren.nu/object/utrecht-3533jc-195-schonberglaan-b6ee17c63a926f7991fe7545c1baef49",
@@ -150,6 +151,7 @@
   "https://ikwilhuren.nu/object/utrecht-3544sg-330-houtrakgracht-2d1816971ba3a5e76b24738e4a429213",
   "https://ikwilhuren.nu/object/utrecht-3544vs-55-eerste-westerparklaan-0924e4ae852eac889de2e13f49a81720",
   "https://ikwilhuren.nu/object/utrecht-3552as-361-nijenoord-9dfc42059191e9e0bdc144e9e3832902",
+  "https://ikwilhuren.nu/object/utrecht-3552as-45-nijenoord-275fc902bd7c06b12c600b404396499c",
   "https://ikwilhuren.nu/object/utrecht-3552as-67-nijenoord-3d8e7a87b607911c63407c0335de64ec",
   "https://ikwilhuren.nu/object/utrecht-3552as-79-nijenoord-14c858d952d5069583b499df9d6840cb",
   "https://ikwilhuren.nu/object/utrecht-3552tl-10-13-jagerskade-a25ff034a09cdb73676db939bec5ac8f",
@@ -394,6 +396,7 @@
   "12 brigittenstraat": "2026-12-16",
   "121 eerste muntmeesterslaan": "2026-12-16",
   "121 sijpesteijnkade": "2026-11-29",
+  "1226 europaplein": "2026-12-16",
   "13 coehoornstraat menno": "2026-12-16",
   "13 korenschoofstraat": "2026-11-19",
   "13 melissekade": "2026-11-29",
@@ -503,6 +506,7 @@
   "43 euterpedreef": "2026-12-04",
   "43 muntmeesterslaan tweede": "2026-12-16",
   "44 cornelis roobolstraat": "2026-12-02",
+  "45 nijenoord": "2026-12-16",
   "485 twellosebeeklaan": "2026-12-04",
   "5 jansdam": "2026-11-19",
   "50 londenstraat": "2026-12-16",
@@ -547,9 +551,25 @@
   "94 bijnkershoeklaan": "2026-12-16",
   "94 rijndreef vader": "2026-11-26",
   "97 eelderdiephof": "2026-12-04",
-  "9875 galaxy tower": "2026-12-14"
+  "9875 galaxy tower": "2026-12-16"
  },
  "_funde": [
+  {
+   "facts": "1.256 € · 58 m² · 1 SZ",
+   "label": "Nijenoord 45",
+   "source": "MVGM ikwilhuren",
+   "url": "https://ikwilhuren.nu/object/utrecht-3552as-45-nijenoord-275fc902bd7c06b12c600b404396499c",
+   "verdict": "nein: zu teuer",
+   "when": "16.12. 17:54"
+  },
+  {
+   "facts": "1.275 € · 66 m² · 2 SZ",
+   "label": "Europaplein 1226",
+   "source": "MVGM ikwilhuren",
+   "url": "https://ikwilhuren.nu/object/utrecht-3526wz-1226-europaplein-e51065b2228798dd911d2d02895764b0",
+   "verdict": "nein: zu teuer",
+   "when": "16.12. 17:54"
+  },
   {
    "facts": "2.000 € · 87 m² · 2 SZ",
    "label": "Heemstedelaan",
@@ -1714,7 +1734,7 @@
   },
   "Cartesius CAB/Samara": {
    "empty": 4,
-   "fails": 1
+   "fails": 2
   },
   "Cartesius Carmen": {
    "empty": 0,
@@ -1725,7 +1745,7 @@
    "fails": 0
   },
   "HouseHunting": {
-   "empty": 1,
+   "empty": 2,
    "fails": 0
   },
   "Interhouse Utrecht": {
@@ -1738,22 +1758,22 @@
   },
   "Makelaardij Stek": {
    "empty": 0,
-   "fails": 25
+   "fails": 26
   },
   "Melvin de Makelaar": {
    "empty": 0,
    "fails": 0
   },
   "Merwede": {
-   "empty": 1,
+   "empty": 0,
    "fails": 0
   },
   "Neubau-Mietprojekte": {
    "empty": 0,
-   "fails": 2
+   "fails": 0
   },
   "Rotsvast": {
-   "empty": 7,
+   "empty": 8,
    "fails": 0
   },
   "Van der Huizen": {
