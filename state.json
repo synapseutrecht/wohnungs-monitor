@@ -156,6 +156,7 @@
   "https://ikwilhuren.nu/object/utrecht-3552as-79-nijenoord-14c858d952d5069583b499df9d6840cb",
   "https://ikwilhuren.nu/object/utrecht-3552tl-10-13-jagerskade-a25ff034a09cdb73676db939bec5ac8f",
   "https://ikwilhuren.nu/object/utrecht-3552tl-12-18-jagerskade-bbbbb1cfcceb780b72e977c015140b28",
+  "https://ikwilhuren.nu/object/utrecht-3554ba-21-koppestokstraat-66d4ccd90569e0ea2ec0cf8c5bde00fb",
   "https://ikwilhuren.nu/object/utrecht-3554bt-38-cornelis-roobolstraat-4b442abcbfaa8f5182f8de6c087c1a2b",
   "https://ikwilhuren.nu/object/utrecht-3554bt-44-cornelis-roobolstraat-a488aa4cc068b9916a23582944e74efe",
   "https://ikwilhuren.nu/object/utrecht-3561xa-94-vader-rijndreef-e850b3274a9b15fcdfb6622b880c2d64",
@@ -319,7 +320,8 @@
   "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682476-londenstraat-40",
   "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682523-jan-pieterszoon-coenstraat-77",
   "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682534-jan-van-scorelstraat-164",
-  "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682547-arthur-van-schendelstraat-699"
+  "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682547-arthur-van-schendelstraat-699",
+  "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682842-boerhaavelaan-86"
  ],
  "Vesteda Utrecht": [
   "0 Houses",
@@ -332,7 +334,8 @@
   "€ 1415 - € 1535",
   "€ 1680",
   "€ 1730",
-  "€ 1730 - € 1805"
+  "€ 1730 - € 1805",
+  "€ 980 - € 2205"
  ],
  "Your-House": [
   "https://your-house.nl/woningaanbod/huur/utrecht/albatrosstraat/32-bs",
@@ -450,6 +453,7 @@
   "2 wageningseberg": "2026-12-17",
   "20 lloyd webberhof": "2026-11-27",
   "20 molenwerfhof": "2026-12-17",
+  "21 koppestokstraat": "2026-12-17",
   "21 vinkenlaan": "2026-12-05",
   "222 rachmaninoffplantsoen": "2026-11-27",
   "23 bb oudwijk": "2026-11-29",
@@ -544,6 +548,7 @@
   "83 c voorstraat": "2026-12-17",
   "834 livingstonelaan": "2026-12-09",
   "84 bijnkershoeklaan": "2026-12-17",
+  "86 boerhaavelaan": "2026-12-17",
   "87 h lange nieuwstraat": "2026-12-17",
   "89 c goylaan t": "2026-12-03",
   "9 eelderdiephof": "2026-11-29",
@@ -554,6 +559,30 @@
   "9875 galaxy tower": "2026-12-17"
  },
  "_funde": [
+  {
+   "facts": "–",
+   "label": "€ 980 - € 2205",
+   "source": "Vesteda Utrecht",
+   "url": "https://www.vesteda.com/en/utrecht-houses-for-rent",
+   "verdict": "Projekt",
+   "when": "17.12. 13:41"
+  },
+  {
+   "facts": "1.912 € · 95 m² · Zi. ?",
+   "label": "Koppestokstraat 21",
+   "source": "MVGM ikwilhuren",
+   "url": "https://ikwilhuren.nu/object/utrecht-3554ba-21-koppestokstraat-66d4ccd90569e0ea2ec0cf8c5bde00fb",
+   "verdict": "nein: zu teuer",
+   "when": "17.12. 13:41"
+  },
+  {
+   "facts": "2.500 € · 90 m² · 3 SZ",
+   "label": "Boerhaavelaan 86",
+   "source": "Vastgoed Nederland",
+   "url": "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682842-boerhaavelaan-86",
+   "verdict": "nein: zu teuer",
+   "when": "17.12. 13:41"
+  },
   {
    "facts": "1.256 € · 58 m² · 1 SZ",
    "label": "Nijenoord 45",
@@ -1734,7 +1763,7 @@
   },
   "Cartesius CAB/Samara": {
    "empty": 4,
-   "fails": 3
+   "fails": 4
   },
   "Cartesius Carmen": {
    "empty": 0,
@@ -1745,7 +1774,7 @@
    "fails": 0
   },
   "HouseHunting": {
-   "empty": 3,
+   "empty": 4,
    "fails": 0
   },
   "Interhouse Utrecht": {
@@ -1758,7 +1787,7 @@
   },
   "Makelaardij Stek": {
    "empty": 0,
-   "fails": 27
+   "fails": 28
   },
   "Melvin de Makelaar": {
    "empty": 0,
@@ -1773,7 +1802,7 @@
    "fails": 0
   },
   "Rotsvast": {
-   "empty": 9,
+   "empty": 10,
    "fails": 0
   },
   "Van der Huizen": {

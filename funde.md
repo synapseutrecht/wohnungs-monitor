@@ -4,6 +4,9 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 17.12. 13:41 | Projekt | – | [€ 980 - € 2205](https://www.vesteda.com/en/utrecht-houses-for-rent) | Vesteda Utrecht |
+| 17.12. 13:41 | nein: zu teuer | 1.912 € · 95 m² · Zi. ? | [Koppestokstraat 21](https://ikwilhuren.nu/object/utrecht-3554ba-21-koppestokstraat-66d4ccd90569e0ea2ec0cf8c5bde00fb) | MVGM ikwilhuren |
+| 17.12. 13:41 | nein: zu teuer | 2.500 € · 90 m² · 3 SZ | [Boerhaavelaan 86](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682842-boerhaavelaan-86) | Vastgoed Nederland |
 | 16.12. 17:54 | nein: zu teuer | 1.256 € · 58 m² · 1 SZ | [Nijenoord 45](https://ikwilhuren.nu/object/utrecht-3552as-45-nijenoord-275fc902bd7c06b12c600b404396499c) | MVGM ikwilhuren |
 | 16.12. 17:54 | nein: zu teuer | 1.275 € · 66 m² · 2 SZ | [Europaplein 1226](https://ikwilhuren.nu/object/utrecht-3526wz-1226-europaplein-e51065b2228798dd911d2d02895764b0) | MVGM ikwilhuren |
 | 16.12. 03:55 | nein: zu teuer | 2.000 € · 87 m² · 2 SZ | [Heemstedelaan](https://www.123wonen.nl/huur/utrecht/appartement/heemstedelaan-1939-25) | 123Wonen |
