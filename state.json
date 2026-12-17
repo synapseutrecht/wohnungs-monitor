@@ -5,6 +5,7 @@
   "https://www.123wonen.nl/huur/utrecht/appartement/h%c3%a4ndelstraat-1931-25",
   "https://www.123wonen.nl/huur/utrecht/appartement/heemstedelaan-1934-25",
   "https://www.123wonen.nl/huur/utrecht/appartement/heemstedelaan-1939-25",
+  "https://www.123wonen.nl/huur/utrecht/appartement/oud-wulvenplantsoen-1941-25",
   "https://www.123wonen.nl/huur/utrecht/appartement/prinses+ireneplateau-1923-25",
   "https://www.123wonen.nl/huur/utrecht/appartement/vleutenseweg-1932-25",
   "https://www.123wonen.nl/huur/utrecht/flat+galerij-portiek/jo+w%c3%bcthrichlaan-1921-25",
@@ -124,6 +125,7 @@
   "https://ikwilhuren.nu/object/utrecht-3521dk-97-eelderdiephof-5ac60aaac993b884da745cf2f86a7e9a",
   "https://ikwilhuren.nu/object/utrecht-3521ds-485-twellosebeeklaan-0174c9f59e3847197c97e1a74287b197",
   "https://ikwilhuren.nu/object/utrecht-3521dt-10-twellosebeeklaan-f0ad2c968f9ecff775e9386301d884ab",
+  "https://ikwilhuren.nu/object/utrecht-3521dt-34-twellosebeeklaan-7ccad2f9e5b2548c08f7fbb663c203d7",
   "https://ikwilhuren.nu/object/utrecht-3521dv-168-twellosebeeklaan-784f4ad4bd0589a0e336be98698364c0",
   "https://ikwilhuren.nu/object/utrecht-3525ab-89-c-t-goylaan-7e19c4ba33ca35271238a4f61e9733fa",
   "https://ikwilhuren.nu/object/utrecht-3525bt-38-neerlandiakade-f82c50bcac2851f1adde4814c9a6830b",
@@ -321,7 +323,8 @@
   "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682523-jan-pieterszoon-coenstraat-77",
   "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682534-jan-van-scorelstraat-164",
   "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682547-arthur-van-schendelstraat-699",
-  "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682842-boerhaavelaan-86"
+  "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682842-boerhaavelaan-86",
+  "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682876-loeff-berchmakerstraat-48"
  ],
  "Vesteda Utrecht": [
   "0 Houses",
@@ -351,6 +354,7 @@
   "https://your-house.nl/woningaanbod/huur/utrecht/jutfaseweg/ref-02627",
   "https://your-house.nl/woningaanbod/huur/utrecht/koekoekstraat/31-j",
   "https://your-house.nl/woningaanbod/huur/utrecht/livingstonelaan/834",
+  "https://your-house.nl/woningaanbod/huur/utrecht/loeff-berchmakerstraat/48",
   "https://your-house.nl/woningaanbod/huur/utrecht/loeff-berchmakerstraat/48-ref-02503",
   "https://your-house.nl/woningaanbod/huur/utrecht/marnixlaan/284",
   "https://your-house.nl/woningaanbod/huur/utrecht/oudegracht/29",
@@ -429,6 +433,7 @@
   "1934 25 heemstedelaan": "2026-12-15",
   "1935 25 athenestraat overige": "2026-12-17",
   "1939 25 heemstedelaan": "2026-12-17",
+  "1941 25 oud wulvenplantsoen": "2026-12-17",
   "195 schonberglaan": "2026-11-27",
   "199 rachmaninoffplantsoen": "2026-12-02",
   "2 242 marnixlaan": "2026-12-17",
@@ -490,6 +495,7 @@
   "34 d effenstraat justus": "2026-12-12",
   "34 melissekade": "2026-12-06",
   "34 tussenbusstraat": "2026-12-03",
+  "34 twellosebeeklaan": "2026-12-17",
   "35 adolf b mayerlaan professor": "2026-11-29",
   "35 zijdebalenstraat": "2026-12-06",
   "352 hogeweide": "2026-11-27",
@@ -511,6 +517,7 @@
   "43 muntmeesterslaan tweede": "2026-12-17",
   "44 cornelis roobolstraat": "2026-12-02",
   "45 nijenoord": "2026-12-17",
+  "48 berchmakerstraat loeff": "2026-12-17",
   "485 twellosebeeklaan": "2026-12-04",
   "5 jansdam": "2026-11-19",
   "50 londenstraat": "2026-12-17",
@@ -559,6 +566,30 @@
   "9875 galaxy tower": "2026-12-17"
  },
  "_funde": [
+  {
+   "facts": "2.600 € · 138 m² · 3 SZ",
+   "label": "Oud Wulvenplantsoen",
+   "source": "123Wonen",
+   "url": "https://www.123wonen.nl/huur/utrecht/appartement/oud-wulvenplantsoen-1941-25",
+   "verdict": "nein: zu teuer",
+   "when": "17.12. 19:06"
+  },
+  {
+   "facts": "1.890 € · 50 m² · 2 SZ",
+   "label": "Twellosebeeklaan 34",
+   "source": "MVGM ikwilhuren",
+   "url": "https://ikwilhuren.nu/object/utrecht-3521dt-34-twellosebeeklaan-7ccad2f9e5b2548c08f7fbb663c203d7",
+   "verdict": "nein: zu teuer",
+   "when": "17.12. 19:06"
+  },
+  {
+   "facts": "2.850 € · 110 m² · 2 SZ",
+   "label": "Loeff Berchmakerstraat 48",
+   "source": "Vastgoed Nederland",
+   "url": "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682876-loeff-berchmakerstraat-48",
+   "verdict": "nein: zu teuer",
+   "when": "17.12. 19:06"
+  },
   {
    "facts": "–",
    "label": "€ 980 - € 2205",
@@ -1762,8 +1793,8 @@
    "fails": 0
   },
   "Cartesius CAB/Samara": {
-   "empty": 4,
-   "fails": 4
+   "empty": 5,
+   "fails": 0
   },
   "Cartesius Carmen": {
    "empty": 0,
@@ -1774,7 +1805,7 @@
    "fails": 0
   },
   "HouseHunting": {
-   "empty": 4,
+   "empty": 5,
    "fails": 0
   },
   "Interhouse Utrecht": {
@@ -1787,7 +1818,7 @@
   },
   "Makelaardij Stek": {
    "empty": 0,
-   "fails": 28
+   "fails": 29
   },
   "Melvin de Makelaar": {
    "empty": 0,
@@ -1802,7 +1833,7 @@
    "fails": 0
   },
   "Rotsvast": {
-   "empty": 10,
+   "empty": 11,
    "fails": 0
   },
   "Van der Huizen": {
