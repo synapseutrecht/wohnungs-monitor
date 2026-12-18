@@ -4,6 +4,7 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 18.12. 13:17 | nein: zu teuer | 1.750 € · 60 m² · 1 SZ | [Jan Pieterszoon Coenstraat 10](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682997-jan-pieterszoon-coenstraat-10) | Vastgoed Nederland |
 | 17.12. 19:06 | nein: zu teuer | 2.600 € · 138 m² · 3 SZ | [Oud Wulvenplantsoen](https://www.123wonen.nl/huur/utrecht/appartement/oud-wulvenplantsoen-1941-25) | 123Wonen |
 | 17.12. 19:06 | nein: zu teuer | 1.890 € · 50 m² · 2 SZ | [Twellosebeeklaan 34](https://ikwilhuren.nu/object/utrecht-3521dt-34-twellosebeeklaan-7ccad2f9e5b2548c08f7fbb663c203d7) | MVGM ikwilhuren |
 | 17.12. 19:06 | nein: zu teuer | 2.850 € · 110 m² · 2 SZ | [Loeff Berchmakerstraat 48](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682876-loeff-berchmakerstraat-48) | Vastgoed Nederland |
