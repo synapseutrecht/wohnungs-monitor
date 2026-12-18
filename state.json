@@ -22,18 +22,23 @@
   "https://365makelaardij.nl/en/wonen/houttuinen-66-d",
   "https://365makelaardij.nl/en/wonen/kerkstraat-1b-zwolle-2",
   "https://365makelaardij.nl/en/wonen/menno-van-coehoornstraat-13",
+  "https://365makelaardij.nl/en/wonen/mercuriusweg-105",
   "https://365makelaardij.nl/en/wonen/van-bijnkershoeklaan-84",
   "https://365makelaardij.nl/en/wonen/van-bijnkershoeklaan-94",
   "https://365makelaardij.nl/en/wonen/van-heuven-goedhartlaan-103",
   "https://365makelaardij.nl/en/wonen/vinkenlaan-21"
  ],
  "B&S Rental Service": [
+  "https://www.bnsrentalservice.nl/en/listings/utrecht/cervanteslaan-7/6b255e678f8f9600077d58a1",
   "https://www.bnsrentalservice.nl/en/listings/utrecht/constant-erzeijstraat-8-a/6b0d6b2edff87a0007578612",
+  "https://www.bnsrentalservice.nl/en/listings/utrecht/jan-pieterszoon-coenstraat-10-a/6b2526278f8f96000756fdac",
   "https://www.bnsrentalservice.nl/en/listings/utrecht/kapelstraat-66/6af5940c0e8818f2d5a5c4cd",
   "https://www.bnsrentalservice.nl/en/listings/utrecht/kapelstraat-66/6b06efd0b5a086f1643cc8fc",
+  "https://www.bnsrentalservice.nl/en/listings/utrecht/kapelstraat-66/6b255e678f8f9600077d59de",
   "https://www.bnsrentalservice.nl/en/listings/utrecht/londenstraat-40/6adb441bbce7f1ad7f3ed0eb",
   "https://www.bnsrentalservice.nl/en/listings/utrecht/londenstraat-40/6b2131a4db65d00007dba316",
   "https://www.bnsrentalservice.nl/en/listings/utrecht/madridstraat-90-c/6afece8d3d84d31a0955c03a",
+  "https://www.bnsrentalservice.nl/en/listings/utrecht/madridstraat-90-c/6b255e678f8f9600077d5a2f",
   "https://www.bnsrentalservice.nl/en/listings/utrecht/molenwerfhof-20/6b12b12ce480d70007845459",
   "https://www.bnsrentalservice.nl/en/listings/utrecht/oudegracht-127-1/6aff06ca3d84d31a0978c7c5",
   "https://www.bnsrentalservice.nl/en/listings/utrecht/parkzichtlaan-29/6afd992b630610d30086fcd1",
@@ -161,6 +166,7 @@
   "https://ikwilhuren.nu/object/utrecht-3554ba-21-koppestokstraat-66d4ccd90569e0ea2ec0cf8c5bde00fb",
   "https://ikwilhuren.nu/object/utrecht-3554bt-38-cornelis-roobolstraat-4b442abcbfaa8f5182f8de6c087c1a2b",
   "https://ikwilhuren.nu/object/utrecht-3554bt-44-cornelis-roobolstraat-a488aa4cc068b9916a23582944e74efe",
+  "https://ikwilhuren.nu/object/utrecht-3555xv-76-goudesteinlaan-a0fb51df83505a20c2ab258e509da13f",
   "https://ikwilhuren.nu/object/utrecht-3561xa-94-vader-rijndreef-e850b3274a9b15fcdfb6622b880c2d64",
   "https://ikwilhuren.nu/object/utrecht-3571jl-325-eykmanlaan-55b80e01f75c161fab073c8bdcc19e7a",
   "https://ikwilhuren.nu/object/utrecht-3573sj-29-oldenburgerstraat-61f2be334d57098a7a5ef0ed826d9ccd",
@@ -325,7 +331,9 @@
   "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682547-arthur-van-schendelstraat-699",
   "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682842-boerhaavelaan-86",
   "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682876-loeff-berchmakerstraat-48",
-  "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682997-jan-pieterszoon-coenstraat-10"
+  "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682997-jan-pieterszoon-coenstraat-10",
+  "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-683056-kapelstraat-66",
+  "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-683099-cervanteslaan-7"
  ],
  "Vesteda Utrecht": [
   "0 Houses",
@@ -393,11 +401,13 @@
   "1 hebe kohlbruggeweg": "2026-12-18",
   "1 plantenkaspad": "2026-12-02",
   "10 13 jagerskade": "2026-11-29",
+  "10 a coenstraat jan pieterszoon": "2026-12-18",
   "10 bekkerstraat": "2026-12-17",
   "10 coenstraat jan pieterszoon": "2026-12-18",
   "10 twellosebeeklaan": "2026-11-29",
   "103 goedhartlaan heuven": "2026-12-15",
   "105 erroll garnerstraat": "2026-11-27",
+  "105 mercuriusweg": "2026-12-18",
   "11 iepstraat": "2026-12-18",
   "119 b oudegracht": "2026-12-18",
   "12 18 jagerskade": "2026-11-24",
@@ -536,8 +546,8 @@
   "62 eschersingel": "2026-12-18",
   "62 haflingerstraat": "2026-11-19",
   "64 rolderdiephof": "2026-11-27",
-  "66 d houttuinen": "2026-12-11",
-  "66 kapelstraat": "2026-12-06",
+  "66 d houttuinen": "2026-12-18",
+  "66 kapelstraat": "2026-12-18",
   "66 korenschoofstraat": "2026-12-02",
   "67 nijenoord": "2026-12-02",
   "68 voorsterbeeklaan": "2026-12-03",
@@ -547,6 +557,7 @@
   "70 vinkenburgstraat": "2026-11-25",
   "70 vredenburg": "2026-12-18",
   "752 rooseveltlaan": "2026-11-29",
+  "76 goudesteinlaan": "2026-12-18",
   "77 coenstraat jan pieterszoon": "2026-12-18",
   "79 nijenoord": "2026-11-29",
   "8 a constant erzeijstraat": "2026-12-09",
@@ -561,13 +572,37 @@
   "87 h lange nieuwstraat": "2026-12-18",
   "89 c goylaan t": "2026-12-03",
   "9 eelderdiephof": "2026-11-29",
-  "90 c madridstraat": "2026-11-24",
+  "90 c madridstraat": "2026-12-18",
   "94 bijnkershoeklaan": "2026-12-18",
   "94 rijndreef vader": "2026-11-26",
   "97 eelderdiephof": "2026-12-04",
   "9875 galaxy tower": "2026-12-18"
  },
  "_funde": [
+  {
+   "facts": "1.650 € · 65 m² · 1 SZ",
+   "label": "Mercuriusweg 105",
+   "source": "365 Makelaardij",
+   "url": "https://365makelaardij.nl/en/wonen/mercuriusweg-105",
+   "verdict": "nein: zu teuer",
+   "when": "18.12. 18:47"
+  },
+  {
+   "facts": "1.750 € · 60 m² · 1 SZ",
+   "label": "Jan Pieterszoon Coenstraat 10 A",
+   "source": "B&S Rental Service",
+   "url": "https://www.bnsrentalservice.nl/en/listings/utrecht/jan-pieterszoon-coenstraat-10-a/6b2526278f8f96000756fdac",
+   "verdict": "nein: zu teuer",
+   "when": "18.12. 18:46"
+  },
+  {
+   "facts": "1.555 € · 69 m² · 2 SZ",
+   "label": "Goudesteinlaan 76",
+   "source": "MVGM ikwilhuren",
+   "url": "https://ikwilhuren.nu/object/utrecht-3555xv-76-goudesteinlaan-a0fb51df83505a20c2ab258e509da13f",
+   "verdict": "nein: zu teuer",
+   "when": "18.12. 18:46"
+  },
   {
    "facts": "1.750 € · 60 m² · 1 SZ",
    "label": "Jan Pieterszoon Coenstraat 10",
@@ -1804,7 +1839,7 @@
   },
   "Cartesius CAB/Samara": {
    "empty": 6,
-   "fails": 1
+   "fails": 2
   },
   "Cartesius Carmen": {
    "empty": 0,
@@ -1815,7 +1850,7 @@
    "fails": 0
   },
   "HouseHunting": {
-   "empty": 7,
+   "empty": 8,
    "fails": 0
   },
   "Interhouse Utrecht": {
@@ -1828,7 +1863,7 @@
   },
   "Makelaardij Stek": {
    "empty": 0,
-   "fails": 31
+   "fails": 32
   },
   "Melvin de Makelaar": {
    "empty": 0,
@@ -1843,7 +1878,7 @@
    "fails": 0
   },
   "Rotsvast": {
-   "empty": 13,
+   "empty": 14,
    "fails": 0
   },
   "Van der Huizen": {
