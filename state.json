@@ -265,6 +265,8 @@
   "https://www.vanderhuizen.com/huurwoningen/appartement-2-kamer/te-huur/utrecht-1/centrum/te-huur-ruim-2-kamer-appartement-op-top-lokatie-aan-de-oudegracht-in-utrecht",
   "https://www.vanderhuizen.com/huurwoningen/appartement-2-kamer/te-huur/utrecht-1/leuk-2-kamer-appartement-te-huur-in-centrum-utrecht",
   "https://www.vanderhuizen.com/huurwoningen/appartement-2-kamer/te-huur/utrecht-1/mooi-appartement-op-top-locatie-in-centrum-utrecht",
+  "https://www.vanderhuizen.com/huurwoningen/appartement-2-kamer/te-huur/utrecht-1/op-rustige-locatie-nabij-de-gezellige-binnenstad-gelegen-2-kamer-appartement",
+  "https://www.vanderhuizen.com/huurwoningen/appartement-2-kamer/te-huur/utrecht-1/te-huur-een-leuke-studio-gelegen-aan-de-rapenburchdreef-te-utrecht-2",
   "https://www.vanderhuizen.com/huurwoningen/appartement-3-kamer/te-huur/utrecht-1/centrum/te-huur-ruim-3-kamerappartement-in-hartje-utrecht",
   "https://www.vanderhuizen.com/huurwoningen/appartement-3-kamer/te-huur/utrecht-1/jansveld-40-5",
   "https://www.vanderhuizen.com/huurwoningen/appartement-3-kamer/te-huur/utrecht-1/ruim-3k-appartement-in-de-binnenstad-van-utrecht-te-huur-voor-studenten",
@@ -382,7 +384,9 @@
   "1 14 laan verzetsstrijders": "2026-12-19",
   "1 18 b dorpsstraat e": "2026-12-19",
   "1 2 b kerkstraat zwolle": "2026-12-18",
+  "1 2 binnenstad gelegen gezellige locatie nabij op rustige": "2026-12-19",
   "1 2 centrum leuk": "2026-12-18",
+  "1 2 een gelegen leuke rapenburchdreef": "2026-12-19",
   "1 2 gelegen leuke rapenburchdreef studenten voor": "2026-12-19",
   "1 2 nabij nette wilhelminapark": "2026-12-19",
   "1 2 studenten voor": "2026-12-19",
@@ -579,6 +583,22 @@
   "9875 galaxy tower": "2026-12-19"
  },
  "_funde": [
+  {
+   "facts": "800 € · 35 m² · 2 Zi.",
+   "label": "te Huur Een Leuke Studio Gelegen aan de Rapenburchdreef te",
+   "source": "Van der Huizen",
+   "url": "https://www.vanderhuizen.com/huurwoningen/appartement-2-kamer/te-huur/utrecht-1/te-huur-een-leuke-studio-gelegen-aan-de-rapenburchdreef-te-utrecht-2",
+   "verdict": "passt",
+   "when": "19.12. 12:43"
+  },
+  {
+   "facts": "1.050 € · 35 m² · 2 Zi.",
+   "label": "Op Rustige Locatie Nabij de Gezellige Binnenstad Gelegen 2 K…",
+   "source": "Van der Huizen",
+   "url": "https://www.vanderhuizen.com/huurwoningen/appartement-2-kamer/te-huur/utrecht-1/op-rustige-locatie-nabij-de-gezellige-binnenstad-gelegen-2-kamer-appartement",
+   "verdict": "passt",
+   "when": "19.12. 12:43"
+  },
   {
    "facts": "1.650 € · 65 m² · 1 SZ",
    "label": "Mercuriusweg 105",
@@ -1839,7 +1859,7 @@
   },
   "Cartesius CAB/Samara": {
    "empty": 6,
-   "fails": 4
+   "fails": 5
   },
   "Cartesius Carmen": {
    "empty": 0,
@@ -1850,7 +1870,7 @@
    "fails": 0
   },
   "HouseHunting": {
-   "empty": 10,
+   "empty": 11,
    "fails": 0
   },
   "Interhouse Utrecht": {
@@ -1863,7 +1883,7 @@
   },
   "Makelaardij Stek": {
    "empty": 0,
-   "fails": 34
+   "fails": 35
   },
   "Melvin de Makelaar": {
    "empty": 0,
@@ -1878,7 +1898,7 @@
    "fails": 0
   },
   "Rotsvast": {
-   "empty": 16,
+   "empty": 17,
    "fails": 0
   },
   "Van der Huizen": {

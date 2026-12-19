@@ -4,6 +4,8 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 19.12. 12:43 | passt | 800 € · 35 m² · 2 Zi. | [te Huur Een Leuke Studio Gelegen aan de Rapenburchdreef te](https://www.vanderhuizen.com/huurwoningen/appartement-2-kamer/te-huur/utrecht-1/te-huur-een-leuke-studio-gelegen-aan-de-rapenburchdreef-te-utrecht-2) | Van der Huizen |
+| 19.12. 12:43 | passt | 1.050 € · 35 m² · 2 Zi. | [Op Rustige Locatie Nabij de Gezellige Binnenstad Gelegen 2 K…](https://www.vanderhuizen.com/huurwoningen/appartement-2-kamer/te-huur/utrecht-1/op-rustige-locatie-nabij-de-gezellige-binnenstad-gelegen-2-kamer-appartement) | Van der Huizen |
 | 18.12. 18:47 | nein: zu teuer | 1.650 € · 65 m² · 1 SZ | [Mercuriusweg 105](https://365makelaardij.nl/en/wonen/mercuriusweg-105) | 365 Makelaardij |
 | 18.12. 18:46 | nein: zu teuer | 1.750 € · 60 m² · 1 SZ | [Jan Pieterszoon Coenstraat 10 A](https://www.bnsrentalservice.nl/en/listings/utrecht/jan-pieterszoon-coenstraat-10-a/6b2526278f8f96000756fdac) | B&S Rental Service |
 | 18.12. 18:46 | nein: zu teuer | 1.555 € · 69 m² · 2 SZ | [Goudesteinlaan 76](https://ikwilhuren.nu/object/utrecht-3555xv-76-goudesteinlaan-a0fb51df83505a20c2ab258e509da13f) | MVGM ikwilhuren |
