@@ -1858,8 +1858,8 @@
    "fails": 0
   },
   "Cartesius CAB/Samara": {
-   "empty": 6,
-   "fails": 6
+   "empty": 7,
+   "fails": 0
   },
   "Cartesius Carmen": {
    "empty": 0,
@@ -1870,7 +1870,7 @@
    "fails": 0
   },
   "HouseHunting": {
-   "empty": 12,
+   "empty": 13,
    "fails": 0
   },
   "Interhouse Utrecht": {
@@ -1883,7 +1883,7 @@
   },
   "Makelaardij Stek": {
    "empty": 0,
-   "fails": 36
+   "fails": 37
   },
   "Melvin de Makelaar": {
    "empty": 0,
@@ -1895,15 +1895,15 @@
   },
   "Neubau-Mietprojekte": {
    "empty": 0,
-   "fails": 0
+   "fails": 1
   },
   "Rotsvast": {
-   "empty": 18,
+   "empty": 19,
    "fails": 0
   },
   "Van der Huizen": {
    "empty": 0,
-   "fails": 0
+   "fails": 1
   },
   "Vastgoed Nederland": {
    "empty": 0,
