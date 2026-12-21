@@ -4,6 +4,9 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 21.12. 15:40 | nein: zu teuer | 1.242 € · 56 m² · 1 SZ | [Nijenoord 117](https://ikwilhuren.nu/object/utrecht-3552as-117-nijenoord-2e4de00b6765274b594606910066b9b0) | MVGM ikwilhuren |
+| 21.12. 15:40 | nein: zu teuer | 1.371 € · 66 m² · 1 SZ | [B Kanaalstraat 30](https://ikwilhuren.nu/object/utrecht-3531ck-30-b-kanaalstraat-f48d7ffd26a9b28c63a7b0a7bd7c2013) | MVGM ikwilhuren |
+| 21.12. 15:40 | passt | 1.220 € · 50 m² · 1 SZ | [van Sijpesteijnkade 189](https://ikwilhuren.nu/object/utrecht-3521ah-189-van-sijpesteijnkade-ef79bb61089585a03611cdbb38248236) | MVGM ikwilhuren |
 | 19.12. 12:43 | passt | 800 € · 35 m² · 2 Zi. | [te Huur Een Leuke Studio Gelegen aan de Rapenburchdreef te](https://www.vanderhuizen.com/huurwoningen/appartement-2-kamer/te-huur/utrecht-1/te-huur-een-leuke-studio-gelegen-aan-de-rapenburchdreef-te-utrecht-2) | Van der Huizen |
 | 19.12. 12:43 | passt | 1.050 € · 35 m² · 2 Zi. | [Op Rustige Locatie Nabij de Gezellige Binnenstad Gelegen 2 K…](https://www.vanderhuizen.com/huurwoningen/appartement-2-kamer/te-huur/utrecht-1/op-rustige-locatie-nabij-de-gezellige-binnenstad-gelegen-2-kamer-appartement) | Van der Huizen |
 | 18.12. 18:47 | nein: zu teuer | 1.650 € · 65 m² · 1 SZ | [Mercuriusweg 105](https://365makelaardij.nl/en/wonen/mercuriusweg-105) | 365 Makelaardij |

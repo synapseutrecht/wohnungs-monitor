@@ -90,6 +90,7 @@
   "https://domvast.nl/woning/utrecht-wageningseberg-260"
  ],
  "HouseHunting": [
+  "https://househunting.nl/en/woningaanbod/16ad1216-7b0b-4fe6-91e9-a2a2e32b2366-pahud-de-mortangesdreef-utrecht-2",
   "https://househunting.nl/en/woningaanbod/2be896ef-6827-4df3-88f4-e7c720a18be4-damstraat-utrecht-2",
   "https://househunting.nl/en/woningaanbod/789c69c7-340b-45f0-a32a-78b14e0426a3-adriaen-van-ostadelaan-utrecht-2",
   "https://househunting.nl/en/woningaanbod/d6c08bc4-d2e1-4071-9032-14d4ac8aa9fa-laan-van-chartroise-utrecht-2",
@@ -122,6 +123,7 @@
   "https://ikwilhuren.nu/object/utrecht-3513dg-66-korenschoofstraat-4cd80027b6106fbe85d5ae3b2c582255",
   "https://ikwilhuren.nu/object/utrecht-3513dh-35-zijdebalenstraat-1cb7e404a9d2bffae9f5f4a21c50bf4f",
   "https://ikwilhuren.nu/object/utrecht-3521ah-121-van-sijpesteijnkade-c847ec3e06c2254ab77a556092a74003",
+  "https://ikwilhuren.nu/object/utrecht-3521ah-189-van-sijpesteijnkade-ef79bb61089585a03611cdbb38248236",
   "https://ikwilhuren.nu/object/utrecht-3521ah-291-van-sijpesteijnkade-31a21d404c9d75bf257764a4c6b7901b",
   "https://ikwilhuren.nu/object/utrecht-3521ah-395-van-sijpesteijnkade-492fe6d7756dd50aab9ecc362ce8dea8",
   "https://ikwilhuren.nu/object/utrecht-3521db-64-rolderdiephof-ba822c69b5e725fb04f31b26633c4287",
@@ -135,6 +137,7 @@
   "https://ikwilhuren.nu/object/utrecht-3525ab-89-c-t-goylaan-7e19c4ba33ca35271238a4f61e9733fa",
   "https://ikwilhuren.nu/object/utrecht-3525bt-38-neerlandiakade-f82c50bcac2851f1adde4814c9a6830b",
   "https://ikwilhuren.nu/object/utrecht-3526wz-1226-europaplein-e51065b2228798dd911d2d02895764b0",
+  "https://ikwilhuren.nu/object/utrecht-3531ck-30-b-kanaalstraat-f48d7ffd26a9b28c63a7b0a7bd7c2013",
   "https://ikwilhuren.nu/object/utrecht-3531ck-34-c-kanaalstraat-40c6c0e2305b43cd03d59bf58903212a",
   "https://ikwilhuren.nu/object/utrecht-3533cz-24-shakespearehof-f08f29b71c24079ba6b5a9973fee544c",
   "https://ikwilhuren.nu/object/utrecht-3533jc-195-schonberglaan-b6ee17c63a926f7991fe7545c1baef49",
@@ -157,6 +160,7 @@
   "https://ikwilhuren.nu/object/utrecht-3544pw-352-hogeweide-9fb56c4c04c5add744bee609ff634963",
   "https://ikwilhuren.nu/object/utrecht-3544sg-330-houtrakgracht-2d1816971ba3a5e76b24738e4a429213",
   "https://ikwilhuren.nu/object/utrecht-3544vs-55-eerste-westerparklaan-0924e4ae852eac889de2e13f49a81720",
+  "https://ikwilhuren.nu/object/utrecht-3552as-117-nijenoord-2e4de00b6765274b594606910066b9b0",
   "https://ikwilhuren.nu/object/utrecht-3552as-361-nijenoord-9dfc42059191e9e0bdc144e9e3832902",
   "https://ikwilhuren.nu/object/utrecht-3552as-45-nijenoord-275fc902bd7c06b12c600b404396499c",
   "https://ikwilhuren.nu/object/utrecht-3552as-67-nijenoord-3d8e7a87b607911c63407c0335de64ec",
@@ -413,6 +417,7 @@
   "105 erroll garnerstraat": "2026-11-27",
   "105 mercuriusweg": "2026-12-21",
   "11 iepstraat": "2026-12-21",
+  "117 nijenoord": "2026-12-21",
   "119 b oudegracht": "2026-12-21",
   "12 18 jagerskade": "2026-11-24",
   "12 a westerdijk": "2026-11-29",
@@ -434,6 +439,7 @@
   "17 amperestraat bs": "2026-12-21",
   "18 spinozaweg": "2026-12-09",
   "181 2 eerste muntmeesterslaan": "2026-12-21",
+  "189 sijpesteijnkade": "2026-12-21",
   "19 386 oudenoord": "2026-11-23",
   "191 rachmaninoffplantsoen": "2026-12-03",
   "1915 25 dwarsligger": "2026-12-21",
@@ -467,7 +473,7 @@
   "2 herbert kawanstraat": "2026-12-06",
   "2 janshovenstraat st": "2026-12-04",
   "2 korte lauwerstraat": "2026-12-15",
-  "2 mortangesdreef pahud": "2026-12-02",
+  "2 mortangesdreef pahud": "2026-12-21",
   "2 oudekamp": "2026-12-04",
   "2 parijsboulevard": "2026-12-21",
   "2 speijkstraat": "2026-12-21",
@@ -495,6 +501,7 @@
   "3 78 c maasdijkstraat": "2026-12-21",
   "3 centrum hartje kamerappartement ruim": "2026-12-21",
   "3 diamantweg": "2026-12-11",
+  "30 b kanaalstraat": "2026-12-21",
   "301 jacobsstraat st": "2026-12-04",
   "302 eisenhowerlaan": "2026-12-21",
   "31 j koekoekstraat": "2026-12-21",
@@ -583,6 +590,30 @@
   "9875 galaxy tower": "2026-12-21"
  },
  "_funde": [
+  {
+   "facts": "1.242 € · 56 m² · 1 SZ",
+   "label": "Nijenoord 117",
+   "source": "MVGM ikwilhuren",
+   "url": "https://ikwilhuren.nu/object/utrecht-3552as-117-nijenoord-2e4de00b6765274b594606910066b9b0",
+   "verdict": "nein: zu teuer",
+   "when": "21.12. 15:40"
+  },
+  {
+   "facts": "1.371 € · 66 m² · 1 SZ",
+   "label": "B Kanaalstraat 30",
+   "source": "MVGM ikwilhuren",
+   "url": "https://ikwilhuren.nu/object/utrecht-3531ck-30-b-kanaalstraat-f48d7ffd26a9b28c63a7b0a7bd7c2013",
+   "verdict": "nein: zu teuer",
+   "when": "21.12. 15:40"
+  },
+  {
+   "facts": "1.220 € · 50 m² · 1 SZ",
+   "label": "van Sijpesteijnkade 189",
+   "source": "MVGM ikwilhuren",
+   "url": "https://ikwilhuren.nu/object/utrecht-3521ah-189-van-sijpesteijnkade-ef79bb61089585a03611cdbb38248236",
+   "verdict": "passt",
+   "when": "21.12. 15:40"
+  },
   {
    "facts": "800 € · 35 m² · 2 Zi.",
    "label": "te Huur Een Leuke Studio Gelegen aan de Rapenburchdreef te",
@@ -1859,7 +1890,7 @@
   },
   "Cartesius CAB/Samara": {
    "empty": 7,
-   "fails": 5
+   "fails": 6
   },
   "Cartesius Carmen": {
    "empty": 0,
@@ -1870,7 +1901,7 @@
    "fails": 0
   },
   "HouseHunting": {
-   "empty": 18,
+   "empty": 0,
    "fails": 0
   },
   "Interhouse Utrecht": {
@@ -1883,7 +1914,7 @@
   },
   "Makelaardij Stek": {
    "empty": 0,
-   "fails": 42
+   "fails": 43
   },
   "Melvin de Makelaar": {
    "empty": 0,
@@ -1898,7 +1929,7 @@
    "fails": 0
   },
   "Rotsvast": {
-   "empty": 24,
+   "empty": 25,
    "fails": 0
   },
   "Van der Huizen": {
@@ -1907,7 +1938,7 @@
   },
   "Vastgoed Nederland": {
    "empty": 0,
-   "fails": 0
+   "fails": 1
   },
   "Vesteda Utrecht": {
    "empty": 0,
