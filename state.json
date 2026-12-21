@@ -248,6 +248,7 @@
   "https://www.nieuwbouw-in-utrecht.nl/project/9875/galaxy-tower"
  ],
  "Rotsvast": [
+  "https://www.rotsvast.nl/en/huren/arthur-van-schendelstraat-utrecht-h01602467650",
   "https://www.rotsvast.nl/en/huren/bekkerstraat-utrecht-h01600249",
   "https://www.rotsvast.nl/en/huren/burgemeester-reigerstraat-utrecht-h01601238",
   "https://www.rotsvast.nl/en/huren/celsiuslaan-utrecht-h01602468129",
@@ -590,6 +591,14 @@
   "9875 galaxy tower": "2026-12-21"
  },
  "_funde": [
+  {
+   "facts": "2.245 € · 87 m² · 2 SZ",
+   "label": "Arthur van Schendelstraat",
+   "source": "Rotsvast",
+   "url": "https://www.rotsvast.nl/en/huren/arthur-van-schendelstraat-utrecht-h01602467650",
+   "verdict": "nein: zu teuer",
+   "when": "21.12. 23:16"
+  },
   {
    "facts": "1.242 € · 56 m² · 1 SZ",
    "label": "Nijenoord 117",
@@ -1890,7 +1899,7 @@
   },
   "Cartesius CAB/Samara": {
    "empty": 7,
-   "fails": 6
+   "fails": 7
   },
   "Cartesius Carmen": {
    "empty": 0,
@@ -1901,7 +1910,7 @@
    "fails": 0
   },
   "HouseHunting": {
-   "empty": 0,
+   "empty": 1,
    "fails": 0
   },
   "Interhouse Utrecht": {
@@ -1914,7 +1923,7 @@
   },
   "Makelaardij Stek": {
    "empty": 0,
-   "fails": 43
+   "fails": 44
   },
   "Melvin de Makelaar": {
    "empty": 0,
@@ -1929,7 +1938,7 @@
    "fails": 0
   },
   "Rotsvast": {
-   "empty": 25,
+   "empty": 0,
    "fails": 0
   },
   "Van der Huizen": {
@@ -1938,7 +1947,7 @@
   },
   "Vastgoed Nederland": {
    "empty": 0,
-   "fails": 1
+   "fails": 0
   },
   "Vesteda Utrecht": {
    "empty": 0,
