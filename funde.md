@@ -4,6 +4,10 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 22.12. 14:44 | Projekt | – | [€ 1730 - € 1850](https://www.vesteda.com/en/utrecht-houses-for-rent) | Vesteda Utrecht |
+| 22.12. 14:44 | passt | 1.150 € · 42 m² · 2 Zi. | [te Huur 2 Kamer Appartement in het Centrum van](https://www.vanderhuizen.com/huurwoningen/appartement-2-kamer/te-huur/utrecht-1/centrum/te-huur-2-kamer-appartement-in-het-centrum-van-utrecht-5) | Van der Huizen |
+| 22.12. 14:44 | nein: zu teuer | 1.275 € · 47 m² · 1 SZ | [Nijenoord 73](https://ikwilhuren.nu/object/utrecht-3552as-73-nijenoord-f36c04e457f067c0a6bbfe69f9a99322) | MVGM ikwilhuren |
+| 22.12. 14:44 | nein: zu teuer | 1.327 € · 61 m² · 1 SZ | [J Kanaalstraat 26](https://ikwilhuren.nu/object/utrecht-3531ck-26-j-kanaalstraat-ede67d462918feee298c091fe210dc50) | MVGM ikwilhuren |
 | 21.12. 23:16 | nein: zu teuer | 2.245 € · 87 m² · 2 SZ | [Arthur van Schendelstraat](https://www.rotsvast.nl/en/huren/arthur-van-schendelstraat-utrecht-h01602467650) | Rotsvast |
 | 21.12. 15:40 | nein: zu teuer | 1.242 € · 56 m² · 1 SZ | [Nijenoord 117](https://ikwilhuren.nu/object/utrecht-3552as-117-nijenoord-2e4de00b6765274b594606910066b9b0) | MVGM ikwilhuren |
 | 21.12. 15:40 | nein: zu teuer | 1.371 € · 66 m² · 1 SZ | [B Kanaalstraat 30](https://ikwilhuren.nu/object/utrecht-3531ck-30-b-kanaalstraat-f48d7ffd26a9b28c63a7b0a7bd7c2013) | MVGM ikwilhuren |
