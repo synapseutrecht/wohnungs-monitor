@@ -4,6 +4,11 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 22.12. 21:03 | nein: zu teuer, kein Schlafzimmer | 1.381 € · 50 m² · 1 SZ | [Vrouwjuttenstraat](https://www.rotsvast.nl/en/huren/vrouwjuttenstraat-utrecht-h01602468193) | Rotsvast |
+| 22.12. 21:03 | nein: zu teuer | 1.720 € · 108 m² · 1 SZ | [Musicallaan 365](https://ikwilhuren.nu/object/utrecht-3543ed-365-musicallaan-10a03ead249597260b885118dc3c1f76) | MVGM ikwilhuren |
+| 22.12. 21:03 | nein: zu teuer | 1.690 € · 67 m² · 1 SZ | [Shakespearehof 29](https://ikwilhuren.nu/object/utrecht-3533cz-29-shakespearehof-fa52aa6a996772dc645c0915dcb1d9be) | MVGM ikwilhuren |
+| 22.12. 21:03 | nein: zu teuer | 1.857 € · 87 m² · Zi. ? | [Rolderdiephof 5](https://ikwilhuren.nu/object/utrecht-3521da-5-rolderdiephof-b2afd0a09d5cbd6b7c927af50f463e14) | MVGM ikwilhuren |
+| 22.12. 21:03 | nein: zu teuer | 2.034 € · 96 m² · 2 SZ | [Korenschoofstraat 57](https://ikwilhuren.nu/object/utrecht-3513de-57-korenschoofstraat-5f923d42fc2e18b15c6beea81562aa24) | MVGM ikwilhuren |
 | 22.12. 14:44 | Projekt | – | [€ 1730 - € 1850](https://www.vesteda.com/en/utrecht-houses-for-rent) | Vesteda Utrecht |
 | 22.12. 14:44 | passt | 1.150 € · 42 m² · 2 Zi. | [te Huur 2 Kamer Appartement in het Centrum van](https://www.vanderhuizen.com/huurwoningen/appartement-2-kamer/te-huur/utrecht-1/centrum/te-huur-2-kamer-appartement-in-het-centrum-van-utrecht-5) | Van der Huizen |
 | 22.12. 14:44 | nein: zu teuer | 1.275 € · 47 m² · 1 SZ | [Nijenoord 73](https://ikwilhuren.nu/object/utrecht-3552as-73-nijenoord-f36c04e457f067c0a6bbfe69f9a99322) | MVGM ikwilhuren |
