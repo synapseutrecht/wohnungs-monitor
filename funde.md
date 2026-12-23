@@ -4,6 +4,14 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 23.12. 14:26 | nein: kein Schlafzimmer | 1.000 € · 25 m² · 1 Zi. | [Studio te Huur Op Een A Locatie aan de Wittevrouwensingel te](https://www.vanderhuizen.com/huurwoningen/studio/te-huur/utrecht-1/centrum/studio-te-huur-op-een-a-locatie-aan-de-wittevrouwensingel-te-utrecht) | Van der Huizen |
+| 23.12. 14:26 | nein: zu teuer | 3.775 € · 150 m² · 3 SZ | [Koningsplein 10 X](https://365makelaardij.nl/en/wonen/koningsplein-10-x) | 365 Makelaardij |
+| 23.12. 14:26 | nein: zu teuer | 1.621 € · 41 m² · 1 SZ | [Oudegracht 119 G](https://www.beumer.nl/wonen/object/oudegracht-119-g-utrecht) | Beumer |
+| 23.12. 14:26 | nein: zu teuer | 1.750 € · 70 m² · 2 SZ | [Erroll Garnerstraat 55](https://www.beumer.nl/wonen/object/erroll-garnerstraat-55-utrecht) | Beumer |
+| 23.12. 14:25 | nein: zu teuer | 1.950 € · 99 m² · 2 SZ | [Prinses Ireneplateau](https://www.rotsvast.nl/en/huren/prinses-ireneplateau-utrecht-h01602468074) | Rotsvast |
+| 23.12. 14:25 | nein: zu teuer | 1.300 € · 50 m² · 1 SZ | [Twellosebeeklaan 255](https://ikwilhuren.nu/object/utrecht-3521dr-255-twellosebeeklaan-15ba0612172be52428bb2ab0c9a71bff) | MVGM ikwilhuren |
+| 23.12. 14:25 | passt | 1.178 € · 44 m² · 1 SZ | [van Sijpesteijnkade 271](https://ikwilhuren.nu/object/utrecht-3521ah-271-van-sijpesteijnkade-d4e0094d0f98c4ccd0731a6f693775bf) | MVGM ikwilhuren |
+| 23.12. 14:25 | nein: zu teuer | 1.983 € · 74 m² · 2 SZ | [Korenschoofstraat 60](https://ikwilhuren.nu/object/utrecht-3513dg-60-korenschoofstraat-754ac3d841c1bbfc9446194ba511f849) | MVGM ikwilhuren |
 | 22.12. 21:03 | nein: zu teuer, kein Schlafzimmer | 1.381 € · 50 m² · 1 SZ | [Vrouwjuttenstraat](https://www.rotsvast.nl/en/huren/vrouwjuttenstraat-utrecht-h01602468193) | Rotsvast |
 | 22.12. 21:03 | nein: zu teuer | 1.720 € · 108 m² · 1 SZ | [Musicallaan 365](https://ikwilhuren.nu/object/utrecht-3543ed-365-musicallaan-10a03ead249597260b885118dc3c1f76) | MVGM ikwilhuren |
 | 22.12. 21:03 | nein: zu teuer | 1.690 € · 67 m² · 1 SZ | [Shakespearehof 29](https://ikwilhuren.nu/object/utrecht-3533cz-29-shakespearehof-fa52aa6a996772dc645c0915dcb1d9be) | MVGM ikwilhuren |
