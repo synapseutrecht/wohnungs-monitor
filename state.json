@@ -140,6 +140,7 @@
   "https://ikwilhuren.nu/object/utrecht-3521dr-255-twellosebeeklaan-15ba0612172be52428bb2ab0c9a71bff",
   "https://ikwilhuren.nu/object/utrecht-3521ds-485-twellosebeeklaan-0174c9f59e3847197c97e1a74287b197",
   "https://ikwilhuren.nu/object/utrecht-3521dt-10-twellosebeeklaan-f0ad2c968f9ecff775e9386301d884ab",
+  "https://ikwilhuren.nu/object/utrecht-3521dt-28-twellosebeeklaan-70cd660d41581141c06edde35ef67ff2",
   "https://ikwilhuren.nu/object/utrecht-3521dt-34-twellosebeeklaan-7ccad2f9e5b2548c08f7fbb663c203d7",
   "https://ikwilhuren.nu/object/utrecht-3521dv-168-twellosebeeklaan-784f4ad4bd0589a0e336be98698364c0",
   "https://ikwilhuren.nu/object/utrecht-3525ab-89-c-t-goylaan-7e19c4ba33ca35271238a4f61e9733fa",
@@ -150,6 +151,7 @@
   "https://ikwilhuren.nu/object/utrecht-3531ck-34-c-kanaalstraat-40c6c0e2305b43cd03d59bf58903212a",
   "https://ikwilhuren.nu/object/utrecht-3533cz-24-shakespearehof-f08f29b71c24079ba6b5a9973fee544c",
   "https://ikwilhuren.nu/object/utrecht-3533cz-29-shakespearehof-fa52aa6a996772dc645c0915dcb1d9be",
+  "https://ikwilhuren.nu/object/utrecht-3533cz-36-shakespearehof-2f1e937415eb4cb0414230d85dbaca04",
   "https://ikwilhuren.nu/object/utrecht-3533jc-195-schonberglaan-b6ee17c63a926f7991fe7545c1baef49",
   "https://ikwilhuren.nu/object/utrecht-3533jz-191-rachmaninoffplantsoen-78280fbc9e3e3e0c5dbab7b17816732e",
   "https://ikwilhuren.nu/object/utrecht-3533jz-199-rachmaninoffplantsoen-5255a729e69aeb62a9d6ba94bacf4762",
@@ -166,6 +168,7 @@
   "https://ikwilhuren.nu/object/utrecht-3543eh-38-lloyd-webberhof-1d9bc3506ebb2a4b0f993b3415b32ac4",
   "https://ikwilhuren.nu/object/utrecht-3544ct-13-melissekade-4a517942462ae6ad2ef23a8e83842da0",
   "https://ikwilhuren.nu/object/utrecht-3544ct-34-melissekade-2980a69b3492e10b0a47b9d1bc55cc9e",
+  "https://ikwilhuren.nu/object/utrecht-3544cx-271-melissekade-703fecf548a6a28148b0a22163723c8e",
   "https://ikwilhuren.nu/object/utrecht-3544db-355-vuurvlindersingel-b5b57961ba2e14f3db08fee97db1bd0f",
   "https://ikwilhuren.nu/object/utrecht-3544mn-336-a-parkzichtlaan-0dcb0cdaa56f9cd1aeec45e28428679f",
   "https://ikwilhuren.nu/object/utrecht-3544pw-352-hogeweide-9fb56c4c04c5add744bee609ff634963",
@@ -185,6 +188,7 @@
   "https://ikwilhuren.nu/object/utrecht-3555xv-76-goudesteinlaan-a0fb51df83505a20c2ab258e509da13f",
   "https://ikwilhuren.nu/object/utrecht-3561xa-94-vader-rijndreef-e850b3274a9b15fcdfb6622b880c2d64",
   "https://ikwilhuren.nu/object/utrecht-3571jl-325-eykmanlaan-55b80e01f75c161fab073c8bdcc19e7a",
+  "https://ikwilhuren.nu/object/utrecht-3573sj-101-oldenburgerstraat-a2c5d6c9cc39e4ce2afa6255aa9b621e",
   "https://ikwilhuren.nu/object/utrecht-3573sj-29-oldenburgerstraat-61f2be334d57098a7a5ef0ed826d9ccd",
   "https://ikwilhuren.nu/object/utrecht-3573sl-62-haflingerstraat-c17bf88a69e8724374a530b44415676c"
  ],
@@ -262,6 +266,7 @@
  "Rotsvast": [
   "https://www.rotsvast.nl/en/huren/arthur-van-schendelstraat-utrecht-h01602467650",
   "https://www.rotsvast.nl/en/huren/bekkerstraat-utrecht-h01600249",
+  "https://www.rotsvast.nl/en/huren/biltstraat-utrecht-h01602467292",
   "https://www.rotsvast.nl/en/huren/burgemeester-reigerstraat-utrecht-h01601238",
   "https://www.rotsvast.nl/en/huren/celsiuslaan-utrecht-h01602468129",
   "https://www.rotsvast.nl/en/huren/cremerplein-utrecht-h01602468092",
@@ -432,6 +437,7 @@
   "10 coenstraat jan pieterszoon": "2026-12-23",
   "10 koningsplein x": "2026-12-23",
   "10 twellosebeeklaan": "2026-11-29",
+  "101 oldenburgerstraat": "2026-12-23",
   "103 goedhartlaan heuven": "2026-12-15",
   "105 erroll garnerstraat": "2026-12-23",
   "105 mercuriusweg": "2026-12-23",
@@ -514,8 +520,10 @@
   "255 twellosebeeklaan": "2026-12-23",
   "26 j kanaalstraat": "2026-12-23",
   "260 wageningseberg": "2026-12-23",
+  "271 melissekade": "2026-12-23",
   "271 sijpesteijnkade": "2026-12-23",
   "277 musicallaan": "2026-12-06",
+  "28 twellosebeeklaan": "2026-12-23",
   "284 marnixlaan": "2026-12-23",
   "29 oldenburgerstraat": "2026-12-02",
   "29 oudegracht": "2026-12-04",
@@ -549,6 +557,7 @@
   "352 hogeweide": "2026-11-27",
   "355 vuurvlindersingel": "2026-12-16",
   "356 armstronglaan louis": "2026-12-15",
+  "36 shakespearehof": "2026-12-23",
   "36 vredenburgplein": "2026-12-04",
   "36 westerdijk": "2026-12-01",
   "361 nijenoord": "2026-12-02",
@@ -621,6 +630,46 @@
   "9875 galaxy tower": "2026-12-23"
  },
  "_funde": [
+  {
+   "facts": "1.122 € · 39 m² · 1 Zi.",
+   "label": "Biltstraat",
+   "source": "Rotsvast",
+   "url": "https://www.rotsvast.nl/en/huren/biltstraat-utrecht-h01602467292",
+   "verdict": "nein: kein Schlafzimmer",
+   "when": "23.12. 20:41"
+  },
+  {
+   "facts": "1.558 € · 14 m² · 2 SZ",
+   "label": "Oldenburgerstraat 101",
+   "source": "MVGM ikwilhuren",
+   "url": "https://ikwilhuren.nu/object/utrecht-3573sj-101-oldenburgerstraat-a2c5d6c9cc39e4ce2afa6255aa9b621e",
+   "verdict": "nein: zu teuer",
+   "when": "23.12. 20:40"
+  },
+  {
+   "facts": "1.720 € · 127 m² · 2 SZ",
+   "label": "Melissekade 271",
+   "source": "MVGM ikwilhuren",
+   "url": "https://ikwilhuren.nu/object/utrecht-3544cx-271-melissekade-703fecf548a6a28148b0a22163723c8e",
+   "verdict": "nein: zu teuer",
+   "when": "23.12. 20:40"
+  },
+  {
+   "facts": "1.765 € · 69 m² · 2 SZ",
+   "label": "Shakespearehof 36",
+   "source": "MVGM ikwilhuren",
+   "url": "https://ikwilhuren.nu/object/utrecht-3533cz-36-shakespearehof-2f1e937415eb4cb0414230d85dbaca04",
+   "verdict": "nein: zu teuer",
+   "when": "23.12. 20:40"
+  },
+  {
+   "facts": "1.665 € · 67 m² · 2 SZ",
+   "label": "Twellosebeeklaan 28",
+   "source": "MVGM ikwilhuren",
+   "url": "https://ikwilhuren.nu/object/utrecht-3521dt-28-twellosebeeklaan-70cd660d41581141c06edde35ef67ff2",
+   "verdict": "nein: zu teuer",
+   "when": "23.12. 20:40"
+  },
   {
    "facts": "1.000 € · 25 m² · 1 Zi.",
    "label": "Studio te Huur Op Een A Locatie aan de Wittevrouwensingel te",
@@ -2065,7 +2114,7 @@
   },
   "Cartesius CAB/Samara": {
    "empty": 7,
-   "fails": 11
+   "fails": 12
   },
   "Cartesius Carmen": {
    "empty": 0,
@@ -2076,7 +2125,7 @@
    "fails": 0
   },
   "HouseHunting": {
-   "empty": 5,
+   "empty": 6,
    "fails": 0
   },
   "Interhouse Utrecht": {
@@ -2089,7 +2138,7 @@
   },
   "Makelaardij Stek": {
    "empty": 0,
-   "fails": 48
+   "fails": 49
   },
   "Melvin de Makelaar": {
    "empty": 0,

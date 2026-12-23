@@ -4,6 +4,11 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 23.12. 20:41 | nein: kein Schlafzimmer | 1.122 € · 39 m² · 1 Zi. | [Biltstraat](https://www.rotsvast.nl/en/huren/biltstraat-utrecht-h01602467292) | Rotsvast |
+| 23.12. 20:40 | nein: zu teuer | 1.558 € · 14 m² · 2 SZ | [Oldenburgerstraat 101](https://ikwilhuren.nu/object/utrecht-3573sj-101-oldenburgerstraat-a2c5d6c9cc39e4ce2afa6255aa9b621e) | MVGM ikwilhuren |
+| 23.12. 20:40 | nein: zu teuer | 1.720 € · 127 m² · 2 SZ | [Melissekade 271](https://ikwilhuren.nu/object/utrecht-3544cx-271-melissekade-703fecf548a6a28148b0a22163723c8e) | MVGM ikwilhuren |
+| 23.12. 20:40 | nein: zu teuer | 1.765 € · 69 m² · 2 SZ | [Shakespearehof 36](https://ikwilhuren.nu/object/utrecht-3533cz-36-shakespearehof-2f1e937415eb4cb0414230d85dbaca04) | MVGM ikwilhuren |
+| 23.12. 20:40 | nein: zu teuer | 1.665 € · 67 m² · 2 SZ | [Twellosebeeklaan 28](https://ikwilhuren.nu/object/utrecht-3521dt-28-twellosebeeklaan-70cd660d41581141c06edde35ef67ff2) | MVGM ikwilhuren |
 | 23.12. 14:26 | nein: kein Schlafzimmer | 1.000 € · 25 m² · 1 Zi. | [Studio te Huur Op Een A Locatie aan de Wittevrouwensingel te](https://www.vanderhuizen.com/huurwoningen/studio/te-huur/utrecht-1/centrum/studio-te-huur-op-een-a-locatie-aan-de-wittevrouwensingel-te-utrecht) | Van der Huizen |
 | 23.12. 14:26 | nein: zu teuer | 3.775 € · 150 m² · 3 SZ | [Koningsplein 10 X](https://365makelaardij.nl/en/wonen/koningsplein-10-x) | 365 Makelaardij |
 | 23.12. 14:26 | nein: zu teuer | 1.621 € · 41 m² · 1 SZ | [Oudegracht 119 G](https://www.beumer.nl/wonen/object/oudegracht-119-g-utrecht) | Beumer |
