@@ -96,11 +96,13 @@
   "https://househunting.nl/en/woningaanbod/16ad1216-7b0b-4fe6-91e9-a2a2e32b2366-pahud-de-mortangesdreef-utrecht-2",
   "https://househunting.nl/en/woningaanbod/2be896ef-6827-4df3-88f4-e7c720a18be4-damstraat-utrecht-2",
   "https://househunting.nl/en/woningaanbod/789c69c7-340b-45f0-a32a-78b14e0426a3-adriaen-van-ostadelaan-utrecht-2",
+  "https://househunting.nl/en/woningaanbod/b4202331-7096-4b8b-bc56-92c88007052a-acaciastraat-utrecht-2",
   "https://househunting.nl/en/woningaanbod/d6c08bc4-d2e1-4071-9032-14d4ac8aa9fa-laan-van-chartroise-utrecht-2",
   "https://househunting.nl/en/woningaanbod/dc776299-1422-4110-a5ac-89fc2648179f-korte-lauwerstraat-utrecht-2",
   "https://househunting.nl/en/woningaanbod/e1e29a4b-c261-4ba3-b81c-57fcb7a365df-pahud-de-mortangesdreef-utrecht-2",
   "https://househunting.nl/en/woningaanbod/e7ade7a0-855b-48e0-82eb-c492d922a2e7-ella-fitzgeraldplein-utrecht-2",
-  "https://househunting.nl/en/woningaanbod/f5f63ad1-0bcf-41c2-bd59-9f271ac42040-korte-lauwerstraat-utrecht-2"
+  "https://househunting.nl/en/woningaanbod/f5f63ad1-0bcf-41c2-bd59-9f271ac42040-korte-lauwerstraat-utrecht-2",
+  "https://househunting.nl/en/woningaanbod/ff3a6576-287e-4300-9ad0-33ab09ae37b2-roelof-drosthof-utrecht-2"
  ],
  "Interhouse Utrecht": [
   "https://interhouse.nl/en/vastgoed/huur/utrecht/appartement/arthur-van-schendelstraat",
@@ -156,8 +158,12 @@
   "https://ikwilhuren.nu/object/utrecht-3533jz-191-rachmaninoffplantsoen-78280fbc9e3e3e0c5dbab7b17816732e",
   "https://ikwilhuren.nu/object/utrecht-3533jz-199-rachmaninoffplantsoen-5255a729e69aeb62a9d6ba94bacf4762",
   "https://ikwilhuren.nu/object/utrecht-3533jz-222-rachmaninoffplantsoen-937faa460edefdd5acd2949a81116ca0",
+  "https://ikwilhuren.nu/object/utrecht-3534bj-43-cab-rondom-31da02e5a66593debe7cb53b67405d4b",
+  "https://ikwilhuren.nu/object/utrecht-3534bj-53-cab-rondom-d34b55b224e80fcfc790bea2fc39f220",
   "https://ikwilhuren.nu/object/utrecht-3534bj-81-cab-rondom-8aadeeefe5c05998efeaf085becc66b7",
+  "https://ikwilhuren.nu/object/utrecht-3534bm-120-tussenbusstraat-928436a40d938239d361afc71a8872d3",
   "https://ikwilhuren.nu/object/utrecht-3534bm-34-tussenbusstraat-29eefaacb86855772b921890f67b1841",
+  "https://ikwilhuren.nu/object/utrecht-3534bm-60-tussenbusstraat-308eb82dedaabedd69acd5515f2e6325",
   "https://ikwilhuren.nu/object/utrecht-3541aa-133-jan-wolkerssingel-6fb380203ecca0fb14f3552ec05db673",
   "https://ikwilhuren.nu/object/utrecht-3543bj-2-herbert-kawanstraat-61c9825b06c7f09b8b12cbb8d67339b2",
   "https://ikwilhuren.nu/object/utrecht-3543eb-356-louis-armstronglaan-89fc2c8feda2e3046816991bdd2067ed",
@@ -261,11 +267,13 @@
   "https://www.nieuwbouw-in-utrecht.nl/project/18601/samara",
   "https://www.nieuwbouw-in-utrecht.nl/project/18602/cab-wonen",
   "https://www.nieuwbouw-in-utrecht.nl/project/18674/huren-in-cartesius",
+  "https://www.nieuwbouw-in-utrecht.nl/project/19463/de-roef-rotsoord",
   "https://www.nieuwbouw-in-utrecht.nl/project/9875/galaxy-tower"
  ],
  "Rotsvast": [
   "https://www.rotsvast.nl/en/huren/arthur-van-schendelstraat-utrecht-h01602467650",
   "https://www.rotsvast.nl/en/huren/bekkerstraat-utrecht-h01600249",
+  "https://www.rotsvast.nl/en/huren/bilderdijkstraat-utrecht-h01602468137",
   "https://www.rotsvast.nl/en/huren/biltstraat-utrecht-h01602467292",
   "https://www.rotsvast.nl/en/huren/burgemeester-reigerstraat-utrecht-h01601238",
   "https://www.rotsvast.nl/en/huren/celsiuslaan-utrecht-h01602468129",
@@ -361,7 +369,8 @@
   "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682876-loeff-berchmakerstraat-48",
   "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-682997-jan-pieterszoon-coenstraat-10",
   "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-683056-kapelstraat-66",
-  "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-683099-cervanteslaan-7"
+  "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-683099-cervanteslaan-7",
+  "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-683621-bilderdijkstraat-74"
  ],
  "Vesteda Utrecht": [
   "0 Houses",
@@ -448,6 +457,7 @@
   "12 18 jagerskade": "2026-11-24",
   "12 a westerdijk": "2026-11-29",
   "12 brigittenstraat": "2026-12-24",
+  "120 tussenbusstraat": "2026-12-24",
   "121 eerste muntmeesterslaan": "2026-12-24",
   "121 sijpesteijnkade": "2026-11-29",
   "1226 europaplein": "2026-12-17",
@@ -489,6 +499,7 @@
   "2 44 tolsteegsingel vz": "2026-12-09",
   "2 5 centrum": "2026-12-24",
   "2 78 c maasdijkstraat": "2026-11-24",
+  "2 acaciastraat": "2026-12-24",
   "2 adriaen ostadelaan": "2026-11-20",
   "2 centrum direct een koestraat lange leuk per": "2026-11-19",
   "2 centrum lokatie op oudegracht ruim top": "2026-12-24",
@@ -496,6 +507,7 @@
   "2 chartroise laan": "2026-11-25",
   "2 d janshovenstraat st": "2026-12-04",
   "2 damstraat": "2026-12-02",
+  "2 drosthof roelof": "2026-12-24",
   "2 ella fitzgeraldplein": "2026-11-20",
   "2 herbert kawanstraat": "2026-12-06",
   "2 janshovenstraat st": "2026-12-04",
@@ -571,6 +583,7 @@
   "4 d lange viestraat": "2026-12-24",
   "40 e valetonlaan": "2026-12-15",
   "40 londenstraat": "2026-12-24",
+  "43 cab rondom": "2026-12-24",
   "43 euterpedreef": "2026-12-04",
   "43 muntmeesterslaan tweede": "2026-12-18",
   "44 cornelis roobolstraat": "2026-12-02",
@@ -584,6 +597,7 @@
   "51 f weerdsingel": "2026-12-04",
   "51 new yorkdreef": "2026-12-24",
   "52 dublinstraat": "2026-12-24",
+  "53 cab rondom": "2026-12-24",
   "53 h maliebaan": "2026-12-06",
   "55 cremerplein": "2026-12-17",
   "55 eerste westerparklaan": "2026-12-06",
@@ -592,6 +606,7 @@
   "59 achter clarenburg": "2026-11-29",
   "59 eelderdiephof": "2026-11-27",
   "60 korenschoofstraat": "2026-12-24",
+  "60 tussenbusstraat": "2026-12-24",
   "62 bachstraat johann sebastian": "2026-12-24",
   "62 eschersingel": "2026-12-24",
   "62 haflingerstraat": "2026-11-19",
@@ -607,6 +622,7 @@
   "70 vinkenburgstraat": "2026-11-25",
   "70 vredenburg": "2026-12-24",
   "73 nijenoord": "2026-12-23",
+  "74 bilderdijkstraat": "2026-12-24",
   "752 rooseveltlaan": "2026-11-29",
   "76 goudesteinlaan": "2026-12-21",
   "77 coenstraat jan pieterszoon": "2026-12-24",
@@ -627,9 +643,81 @@
   "94 bijnkershoeklaan": "2026-12-18",
   "94 rijndreef vader": "2026-11-26",
   "97 eelderdiephof": "2026-12-04",
-  "9875 galaxy tower": "2026-12-23"
+  "9875 galaxy tower": "2026-12-24"
  },
  "_funde": [
+  {
+   "facts": "1.700 € · 76 m² · Zi. ?",
+   "label": "de Roef Rotsoord",
+   "source": "Neubau-Mietprojekte",
+   "url": "https://www.nieuwbouw-in-utrecht.nl/project/19463/de-roef-rotsoord",
+   "verdict": "nein: zu teuer",
+   "when": "24.12. 14:32"
+  },
+  {
+   "facts": "2.050 € · 62 m² · 2 SZ",
+   "label": "Bilderdijkstraat",
+   "source": "Rotsvast",
+   "url": "https://www.rotsvast.nl/en/huren/bilderdijkstraat-utrecht-h01602468137",
+   "verdict": "nein: zu teuer",
+   "when": "24.12. 14:32"
+  },
+  {
+   "facts": "2.795 € · 135 m² · 4 SZ",
+   "label": "Roelof Drosthof",
+   "source": "HouseHunting",
+   "url": "https://househunting.nl/en/woningaanbod/ff3a6576-287e-4300-9ad0-33ab09ae37b2-roelof-drosthof-utrecht-2",
+   "verdict": "nein: zu teuer",
+   "when": "24.12. 14:32"
+  },
+  {
+   "facts": "2.250 € · 96 m² · 3 SZ",
+   "label": "Acaciastraat",
+   "source": "HouseHunting",
+   "url": "https://househunting.nl/en/woningaanbod/b4202331-7096-4b8b-bc56-92c88007052a-acaciastraat-utrecht-2",
+   "verdict": "nein: zu teuer",
+   "when": "24.12. 14:32"
+  },
+  {
+   "facts": "986 € · 55 m² · 1 SZ",
+   "label": "Tussenbusstraat 60",
+   "source": "MVGM ikwilhuren",
+   "url": "https://ikwilhuren.nu/object/utrecht-3534bm-60-tussenbusstraat-308eb82dedaabedd69acd5515f2e6325",
+   "verdict": "passt",
+   "when": "24.12. 14:32"
+  },
+  {
+   "facts": "1.158 € · 71 m² · 1 SZ",
+   "label": "Tussenbusstraat 120",
+   "source": "MVGM ikwilhuren",
+   "url": "https://ikwilhuren.nu/object/utrecht-3534bm-120-tussenbusstraat-928436a40d938239d361afc71a8872d3",
+   "verdict": "passt",
+   "when": "24.12. 14:32"
+  },
+  {
+   "facts": "1.190 € · 74 m² · 2 SZ",
+   "label": "Cab Rondom 53",
+   "source": "MVGM ikwilhuren",
+   "url": "https://ikwilhuren.nu/object/utrecht-3534bj-53-cab-rondom-d34b55b224e80fcfc790bea2fc39f220",
+   "verdict": "passt",
+   "when": "24.12. 14:32"
+  },
+  {
+   "facts": "1.190 € · 74 m² · 2 SZ",
+   "label": "Cab Rondom 43",
+   "source": "MVGM ikwilhuren",
+   "url": "https://ikwilhuren.nu/object/utrecht-3534bj-43-cab-rondom-31da02e5a66593debe7cb53b67405d4b",
+   "verdict": "passt",
+   "when": "24.12. 14:32"
+  },
+  {
+   "facts": "2.050 € · 61 m² · 1 SZ",
+   "label": "Bilderdijkstraat 74",
+   "source": "Vastgoed Nederland",
+   "url": "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-683621-bilderdijkstraat-74",
+   "verdict": "nein: zu teuer",
+   "when": "24.12. 14:31"
+  },
   {
    "facts": "1.122 € · 39 m² · 1 Zi.",
    "label": "Biltstraat",
@@ -2114,7 +2202,7 @@
   },
   "Cartesius CAB/Samara": {
    "empty": 7,
-   "fails": 13
+   "fails": 14
   },
   "Cartesius Carmen": {
    "empty": 0,
@@ -2125,7 +2213,7 @@
    "fails": 0
   },
   "HouseHunting": {
-   "empty": 7,
+   "empty": 0,
    "fails": 0
   },
   "Interhouse Utrecht": {
@@ -2138,7 +2226,7 @@
   },
   "Makelaardij Stek": {
    "empty": 0,
-   "fails": 50
+   "fails": 51
   },
   "Melvin de Makelaar": {
    "empty": 0,
@@ -2150,7 +2238,7 @@
   },
   "Neubau-Mietprojekte": {
    "empty": 0,
-   "fails": 1
+   "fails": 0
   },
   "Rotsvast": {
    "empty": 0,

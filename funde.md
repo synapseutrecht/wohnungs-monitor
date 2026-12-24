@@ -4,6 +4,15 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 24.12. 14:32 | nein: zu teuer | 1.700 € · 76 m² · Zi. ? | [de Roef Rotsoord](https://www.nieuwbouw-in-utrecht.nl/project/19463/de-roef-rotsoord) | Neubau-Mietprojekte |
+| 24.12. 14:32 | nein: zu teuer | 2.050 € · 62 m² · 2 SZ | [Bilderdijkstraat](https://www.rotsvast.nl/en/huren/bilderdijkstraat-utrecht-h01602468137) | Rotsvast |
+| 24.12. 14:32 | nein: zu teuer | 2.795 € · 135 m² · 4 SZ | [Roelof Drosthof](https://househunting.nl/en/woningaanbod/ff3a6576-287e-4300-9ad0-33ab09ae37b2-roelof-drosthof-utrecht-2) | HouseHunting |
+| 24.12. 14:32 | nein: zu teuer | 2.250 € · 96 m² · 3 SZ | [Acaciastraat](https://househunting.nl/en/woningaanbod/b4202331-7096-4b8b-bc56-92c88007052a-acaciastraat-utrecht-2) | HouseHunting |
+| 24.12. 14:32 | passt | 986 € · 55 m² · 1 SZ | [Tussenbusstraat 60](https://ikwilhuren.nu/object/utrecht-3534bm-60-tussenbusstraat-308eb82dedaabedd69acd5515f2e6325) | MVGM ikwilhuren |
+| 24.12. 14:32 | passt | 1.158 € · 71 m² · 1 SZ | [Tussenbusstraat 120](https://ikwilhuren.nu/object/utrecht-3534bm-120-tussenbusstraat-928436a40d938239d361afc71a8872d3) | MVGM ikwilhuren |
+| 24.12. 14:32 | passt | 1.190 € · 74 m² · 2 SZ | [Cab Rondom 53](https://ikwilhuren.nu/object/utrecht-3534bj-53-cab-rondom-d34b55b224e80fcfc790bea2fc39f220) | MVGM ikwilhuren |
+| 24.12. 14:32 | passt | 1.190 € · 74 m² · 2 SZ | [Cab Rondom 43](https://ikwilhuren.nu/object/utrecht-3534bj-43-cab-rondom-31da02e5a66593debe7cb53b67405d4b) | MVGM ikwilhuren |
+| 24.12. 14:31 | nein: zu teuer | 2.050 € · 61 m² · 1 SZ | [Bilderdijkstraat 74](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-683621-bilderdijkstraat-74) | Vastgoed Nederland |
 | 23.12. 20:41 | nein: kein Schlafzimmer | 1.122 € · 39 m² · 1 Zi. | [Biltstraat](https://www.rotsvast.nl/en/huren/biltstraat-utrecht-h01602467292) | Rotsvast |
 | 23.12. 20:40 | nein: zu teuer | 1.558 € · 14 m² · 2 SZ | [Oldenburgerstraat 101](https://ikwilhuren.nu/object/utrecht-3573sj-101-oldenburgerstraat-a2c5d6c9cc39e4ce2afa6255aa9b621e) | MVGM ikwilhuren |
 | 23.12. 20:40 | nein: zu teuer | 1.720 € · 127 m² · 2 SZ | [Melissekade 271](https://ikwilhuren.nu/object/utrecht-3544cx-271-melissekade-703fecf548a6a28148b0a22163723c8e) | MVGM ikwilhuren |
