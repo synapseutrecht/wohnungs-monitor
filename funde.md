@@ -4,6 +4,9 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 24.12. 20:40 | nein: zu teuer, kein Schlafzimmer | 2.115 € · 51 m² · 1 SZ | [Willem Barentszstraat](https://www.rotsvast.nl/en/huren/willem-barentszstraat-utrecht-h01600228) | Rotsvast |
+| 24.12. 20:40 | passt | 965 € · 53 m² · 1 SZ | [Tussenbusstraat 256](https://ikwilhuren.nu/object/utrecht-3534bm-256-tussenbusstraat-858efe179a4c275aa7e121b241d61721) | MVGM ikwilhuren |
+| 24.12. 20:40 | nein: zu teuer | 2.245 € · 51 m² · 1 SZ | [Willem Barentszstraat 18i](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-683686-willem-barentszstraat-18i) | Vastgoed Nederland |
 | 24.12. 14:32 | nein: zu teuer | 1.700 € · 76 m² · Zi. ? | [de Roef Rotsoord](https://www.nieuwbouw-in-utrecht.nl/project/19463/de-roef-rotsoord) | Neubau-Mietprojekte |
 | 24.12. 14:32 | nein: zu teuer | 2.050 € · 62 m² · 2 SZ | [Bilderdijkstraat](https://www.rotsvast.nl/en/huren/bilderdijkstraat-utrecht-h01602468137) | Rotsvast |
 | 24.12. 14:32 | nein: zu teuer | 2.795 € · 135 m² · 4 SZ | [Roelof Drosthof](https://househunting.nl/en/woningaanbod/ff3a6576-287e-4300-9ad0-33ab09ae37b2-roelof-drosthof-utrecht-2) | HouseHunting |
