@@ -2230,8 +2230,8 @@
    "fails": 0
   },
   "Cartesius CAB/Samara": {
-   "empty": 7,
-   "fails": 17
+   "empty": 8,
+   "fails": 0
   },
   "Cartesius Carmen": {
    "empty": 0,
@@ -2251,11 +2251,11 @@
   },
   "MVGM ikwilhuren": {
    "empty": 0,
-   "fails": 0
+   "fails": 1
   },
   "Makelaardij Stek": {
    "empty": 0,
-   "fails": 54
+   "fails": 55
   },
   "Melvin de Makelaar": {
    "empty": 0,
@@ -2267,7 +2267,7 @@
   },
   "Neubau-Mietprojekte": {
    "empty": 0,
-   "fails": 1
+   "fails": 2
   },
   "Rotsvast": {
    "empty": 0,
