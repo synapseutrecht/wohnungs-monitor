@@ -2230,8 +2230,8 @@
    "fails": 0
   },
   "Cartesius CAB/Samara": {
-   "empty": 8,
-   "fails": 2
+   "empty": 9,
+   "fails": 0
   },
   "Cartesius Carmen": {
    "empty": 0,
@@ -2255,7 +2255,7 @@
   },
   "Makelaardij Stek": {
    "empty": 0,
-   "fails": 57
+   "fails": 58
   },
   "Melvin de Makelaar": {
    "empty": 0,
@@ -2267,7 +2267,7 @@
   },
   "Neubau-Mietprojekte": {
    "empty": 0,
-   "fails": 0
+   "fails": 1
   },
   "Rotsvast": {
    "empty": 0,
