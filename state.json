@@ -202,11 +202,13 @@
  ],
  "Makelaardij Stek": [
   "https://www.makelaardijstek.nl/woningaanbod/huur/utrecht/achter-clarenburg/59",
+  "https://www.makelaardijstek.nl/woningaanbod/huur/utrecht/arthur-van-schendelstraat/699",
   "https://www.makelaardijstek.nl/woningaanbod/huur/utrecht/maliebaan/53-h",
   "https://www.makelaardijstek.nl/woningaanbod/huur/utrecht/oudwijk/23-bb",
   "https://www.makelaardijstek.nl/woningaanbod/huur/utrecht/oudwijkerveldstraat/1-a",
   "https://www.makelaardijstek.nl/woningaanbod/huur/utrecht/professor-adolf-mayerlaan/35-b",
   "https://www.makelaardijstek.nl/woningaanbod/huur/utrecht/tannhauserdreef/ref-00485",
+  "https://www.makelaardijstek.nl/woningaanbod/huur/utrecht/tannhauserdreef/ref-00496",
   "https://www.makelaardijstek.nl/woningaanbod/huur/utrecht/westerdijk/12-a"
  ],
  "Melvin de Makelaar": [
@@ -435,7 +437,7 @@
   "1 4 b lange viestraat": "2026-12-27",
   "1 40 5 jansveld": "2026-12-27",
   "1 44 scheldestraat": "2026-12-27",
-  "1 a oudwijkerveldstraat": "2026-11-29",
+  "1 a oudwijkerveldstraat": "2026-12-27",
   "1 amsterdamsestraatweg": "2026-11-25",
   "1 b linschotensingel": "2026-12-06",
   "1 boccacciopad": "2026-12-27",
@@ -459,7 +461,7 @@
   "119 b oudegracht": "2026-12-23",
   "119 g oudegracht": "2026-12-27",
   "12 18 jagerskade": "2026-11-24",
-  "12 a westerdijk": "2026-11-29",
+  "12 a westerdijk": "2026-12-27",
   "12 brigittenstraat": "2026-12-27",
   "120 tussenbusstraat": "2026-12-27",
   "121 eerste muntmeesterslaan": "2026-12-27",
@@ -527,7 +529,7 @@
   "21 koppestokstraat": "2026-12-21",
   "21 vinkenlaan": "2026-12-05",
   "222 rachmaninoffplantsoen": "2026-11-27",
-  "23 bb oudwijk": "2026-11-29",
+  "23 bb oudwijk": "2026-12-27",
   "230 perronlaan": "2026-12-27",
   "232 hartingstraat": "2026-12-14",
   "232 perronlaan": "2026-12-27",
@@ -604,12 +606,12 @@
   "51 new yorkdreef": "2026-12-27",
   "52 dublinstraat": "2026-12-27",
   "53 cab rondom": "2026-12-27",
-  "53 h maliebaan": "2026-12-06",
+  "53 h maliebaan": "2026-12-27",
   "55 cremerplein": "2026-12-17",
   "55 eerste westerparklaan": "2026-12-06",
   "55 erroll garnerstraat": "2026-12-27",
   "57 korenschoofstraat": "2026-12-24",
-  "59 achter clarenburg": "2026-11-29",
+  "59 achter clarenburg": "2026-12-27",
   "59 eelderdiephof": "2026-11-27",
   "60 korenschoofstraat": "2026-12-24",
   "60 tussenbusstraat": "2026-12-27",
@@ -652,6 +654,14 @@
   "9875 galaxy tower": "2026-12-27"
  },
  "_funde": [
+  {
+   "facts": "2.345 € · 80 m² · 3 SZ",
+   "label": "Ref 00496",
+   "source": "Makelaardij Stek",
+   "url": "https://www.makelaardijstek.nl/woningaanbod/huur/utrecht/tannhauserdreef/ref-00496",
+   "verdict": "nein: zu teuer",
+   "when": "27.12. 19:24"
+  },
   {
    "facts": "2.995 € · 115 m² · 3 SZ",
    "label": "Bakemastraat",
@@ -2239,8 +2249,8 @@
    "fails": 0
   },
   "Cartesius CAB/Samara": {
-   "empty": 9,
-   "fails": 3
+   "empty": 10,
+   "fails": 0
   },
   "Cartesius Carmen": {
    "empty": 0,
@@ -2264,7 +2274,7 @@
   },
   "Makelaardij Stek": {
    "empty": 0,
-   "fails": 61
+   "fails": 0
   },
   "Melvin de Makelaar": {
    "empty": 0,
@@ -2276,7 +2286,7 @@
   },
   "Neubau-Mietprojekte": {
    "empty": 0,
-   "fails": 0
+   "fails": 1
   },
   "Rotsvast": {
    "empty": 0,

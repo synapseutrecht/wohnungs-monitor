@@ -4,6 +4,7 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 27.12. 19:24 | nein: zu teuer | 2.345 € · 80 m² · 3 SZ | [Ref 00496](https://www.makelaardijstek.nl/woningaanbod/huur/utrecht/tannhauserdreef/ref-00496) | Makelaardij Stek |
 | 27.12. 02:01 | nein: zu teuer | 2.995 € · 115 m² · 3 SZ | [Bakemastraat](https://interhouse.nl/en/vastgoed/huur/utrecht/woning/bakemastraat) | Interhouse Utrecht |
 | 24.12. 20:40 | nein: zu teuer, kein Schlafzimmer | 2.115 € · 51 m² · 1 SZ | [Willem Barentszstraat](https://www.rotsvast.nl/en/huren/willem-barentszstraat-utrecht-h01600228) | Rotsvast |
 | 24.12. 20:40 | passt | 965 € · 53 m² · 1 SZ | [Tussenbusstraat 256](https://ikwilhuren.nu/object/utrecht-3534bm-256-tussenbusstraat-858efe179a4c275aa7e121b241d61721) | MVGM ikwilhuren |
