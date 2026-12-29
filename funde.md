@@ -4,6 +4,10 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 29.12. 15:46 | nein: zu teuer | 1.602 € · 76 m² · 3 SZ | [Goudesteinlaan 44](https://ikwilhuren.nu/object/utrecht-3555xv-44-goudesteinlaan-4c5df213eef748e4c9c7d251b624320e) | MVGM ikwilhuren |
+| 29.12. 15:46 | nein: zu teuer, kein Schlafzimmer | 2.375 € · 59 m² · 1 SZ | [Willem Barentszstraat 18ii](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-683964-willem-barentszstraat-18ii) | Vastgoed Nederland |
+| 29.12. 15:46 | nein: zu teuer | 1.950 € · 99 m² · 2 SZ | [Prinses Ireneplateau 10](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-683913-prinses-ireneplateau-10) | Vastgoed Nederland |
+| 29.12. 15:46 | nein: zu teuer | 2.350 € · 75 m² · 2 SZ | [Vossegatselaan 12b](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-683884-vossegatselaan-12b) | Vastgoed Nederland |
 | 28.12. 16:57 | nein: zu teuer | 1.867 € · 135 m² · 2 SZ | [Musicallaan 211](https://ikwilhuren.nu/object/utrecht-3543ec-211-musicallaan-abc1e3c0a863623943daac9a6f282b3c) | MVGM ikwilhuren |
 | 28.12. 16:57 | nein: zu teuer | 2.850 € · 100 m² · 2 SZ | [San Marinostraat 79](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-683806-san-marinostraat-79) | Vastgoed Nederland |
 | 27.12. 19:24 | nein: zu teuer | 2.345 € · 80 m² · 3 SZ | [Ref 00496](https://www.makelaardijstek.nl/woningaanbod/huur/utrecht/tannhauserdreef/ref-00496) | Makelaardij Stek |
