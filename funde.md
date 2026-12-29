@@ -4,6 +4,12 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 29.12. 22:38 | nein: zu teuer | 1.950 € · 113 m² · 3 Zi. | [Markt 40 B](https://365makelaardij.nl/en/wonen/markt-40-b) | 365 Makelaardij |
+| 29.12. 22:38 | nein: zu teuer | 3.250 € · 112 m² · 2 SZ | [Koningsplein 10 P](https://365makelaardij.nl/en/wonen/koningsplein-10-p) | 365 Makelaardij |
+| 29.12. 22:38 | nein: zu teuer | 1.750 € · 70 m² · 2 SZ | [Erroll Garnerstraat 123](https://www.beumer.nl/wonen/object/erroll-garnerstraat-123-utrecht) | Beumer |
+| 29.12. 22:38 | nein: zu teuer, kein Schlafzimmer | 2.245 € · 59 m² · 1 SZ | [Willem Barentszstraat](https://www.rotsvast.nl/en/huren/willem-barentszstraat-utrecht-h01600513) | Rotsvast |
+| 29.12. 22:38 | nein: zu teuer | 2.295 € · 75 m² · 1 SZ | [Lauwerecht 161](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-683974-lauwerecht-161) | Vastgoed Nederland |
+| 29.12. 22:38 | nein: zu teuer | 3.495 € · 124 m² · 2 SZ | [Lichtegaard 7bs](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-683973-lichtegaard-7bs) | Vastgoed Nederland |
 | 29.12. 15:46 | nein: zu teuer | 1.602 € · 76 m² · 3 SZ | [Goudesteinlaan 44](https://ikwilhuren.nu/object/utrecht-3555xv-44-goudesteinlaan-4c5df213eef748e4c9c7d251b624320e) | MVGM ikwilhuren |
 | 29.12. 15:46 | nein: zu teuer, kein Schlafzimmer | 2.375 € · 59 m² · 1 SZ | [Willem Barentszstraat 18ii](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-683964-willem-barentszstraat-18ii) | Vastgoed Nederland |
 | 29.12. 15:46 | nein: zu teuer | 1.950 € · 99 m² · 2 SZ | [Prinses Ireneplateau 10](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-683913-prinses-ireneplateau-10) | Vastgoed Nederland |

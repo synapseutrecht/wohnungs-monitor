@@ -21,7 +21,9 @@
   "https://365makelaardij.nl/en/wonen/houtmarkt-1-d",
   "https://365makelaardij.nl/en/wonen/houttuinen-66-d",
   "https://365makelaardij.nl/en/wonen/kerkstraat-1b-zwolle-2",
+  "https://365makelaardij.nl/en/wonen/koningsplein-10-p",
   "https://365makelaardij.nl/en/wonen/koningsplein-10-x",
+  "https://365makelaardij.nl/en/wonen/markt-40-b",
   "https://365makelaardij.nl/en/wonen/menno-van-coehoornstraat-13",
   "https://365makelaardij.nl/en/wonen/mercuriusweg-105",
   "https://365makelaardij.nl/en/wonen/van-bijnkershoeklaan-84",
@@ -36,6 +38,8 @@
   "https://www.bnsrentalservice.nl/en/listings/utrecht/kapelstraat-66/6af5940c0e8818f2d5a5c4cd",
   "https://www.bnsrentalservice.nl/en/listings/utrecht/kapelstraat-66/6b06efd0b5a086f1643cc8fc",
   "https://www.bnsrentalservice.nl/en/listings/utrecht/kapelstraat-66/6b255e678f8f9600077d59de",
+  "https://www.bnsrentalservice.nl/en/listings/utrecht/lauwerecht-161/6acf66a5414bb4a358d19b0a",
+  "https://www.bnsrentalservice.nl/en/listings/utrecht/lichtegaard-7-bs/6aedc72ec72c6914fba7fe39",
   "https://www.bnsrentalservice.nl/en/listings/utrecht/londenstraat-40/6adb441bbce7f1ad7f3ed0eb",
   "https://www.bnsrentalservice.nl/en/listings/utrecht/londenstraat-40/6b2131a4db65d00007dba316",
   "https://www.bnsrentalservice.nl/en/listings/utrecht/madridstraat-90-c/6afece8d3d84d31a0955c03a",
@@ -59,6 +63,7 @@
   "https://www.beumer.nl/wonen/object/eerste-muntmeesterslaan-145-utrecht",
   "https://www.beumer.nl/wonen/object/eerste-muntmeesterslaan-181-utrecht-2",
   "https://www.beumer.nl/wonen/object/erroll-garnerstraat-105-utrecht",
+  "https://www.beumer.nl/wonen/object/erroll-garnerstraat-123-utrecht",
   "https://www.beumer.nl/wonen/object/erroll-garnerstraat-55-utrecht",
   "https://www.beumer.nl/wonen/object/lange-nieuwstraat-87-h-utrecht",
   "https://www.beumer.nl/wonen/object/oudegracht-119-b-utrecht",
@@ -296,6 +301,7 @@
   "https://www.rotsvast.nl/en/huren/vredenburg-utrecht-h01602467720",
   "https://www.rotsvast.nl/en/huren/vrouwjuttenstraat-utrecht-h01602468193",
   "https://www.rotsvast.nl/en/huren/willem-barentszstraat-utrecht-h01600228",
+  "https://www.rotsvast.nl/en/huren/willem-barentszstraat-utrecht-h01600513",
   "https://www.rotsvast.nl/en/huren/willem-barentszstraat-utrecht-h01602467375"
  ],
  "Van der Huizen": [
@@ -383,7 +389,9 @@
   "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-683806-san-marinostraat-79",
   "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-683884-vossegatselaan-12b",
   "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-683913-prinses-ireneplateau-10",
-  "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-683964-willem-barentszstraat-18ii"
+  "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-683964-willem-barentszstraat-18ii",
+  "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-683973-lichtegaard-7bs",
+  "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-683974-lauwerecht-161"
  ],
  "Vesteda Utrecht": [
   "0 Houses",
@@ -459,6 +467,7 @@
   "10 bekkerstraat": "2026-12-17",
   "10 coenstraat jan pieterszoon": "2026-12-29",
   "10 ireneplateau prinses": "2026-12-29",
+  "10 koningsplein p": "2026-12-29",
   "10 koningsplein x": "2026-12-29",
   "10 twellosebeeklaan": "2026-11-29",
   "101 oldenburgerstraat": "2026-12-24",
@@ -477,6 +486,7 @@
   "121 eerste muntmeesterslaan": "2026-12-29",
   "121 sijpesteijnkade": "2026-11-29",
   "1226 europaplein": "2026-12-17",
+  "123 erroll garnerstraat": "2026-12-29",
   "13 coehoornstraat menno": "2026-12-29",
   "13 korenschoofstraat": "2026-11-19",
   "13 melissekade": "2026-11-29",
@@ -486,6 +496,7 @@
   "145 eerste muntmeesterslaan": "2026-12-29",
   "149 c helmichstraat werner": "2026-11-25",
   "153 korenschoofstraat": "2026-12-15",
+  "161 lauwerecht": "2026-12-29",
   "164 jan scorelstraat": "2026-12-29",
   "168 twellosebeeklaan": "2026-12-03",
   "17 amperestraat bs": "2026-12-29",
@@ -505,7 +516,7 @@
   "1928 25 klaverstraat": "2026-12-29",
   "1931 25 händelstraat": "2026-12-29",
   "1932 25 vleutenseweg": "2026-12-29",
-  "1933 25 busken huetstraat": "2026-12-27",
+  "1933 25 busken huetstraat": "2026-12-29",
   "1934 25 heemstedelaan": "2026-12-15",
   "1935 25 athenestraat overige": "2026-12-29",
   "1939 25 heemstedelaan": "2026-12-29",
@@ -601,6 +612,7 @@
   "386 tannhauserdreef": "2026-12-18",
   "395 sijpesteijnkade": "2026-12-16",
   "4 d lange viestraat": "2026-12-29",
+  "40 b markt": "2026-12-29",
   "40 e valetonlaan": "2026-12-15",
   "40 londenstraat": "2026-12-29",
   "43 cab rondom": "2026-12-27",
@@ -638,6 +650,7 @@
   "67 nijenoord": "2026-12-02",
   "68 voorsterbeeklaan": "2026-12-03",
   "699 arthur schendelstraat": "2026-12-29",
+  "7 bs lichtegaard": "2026-12-29",
   "7 cervanteslaan": "2026-12-29",
   "7 dirck zuylenstraat": "2026-12-14",
   "70 vinkenburgstraat": "2026-11-25",
@@ -668,6 +681,54 @@
   "9875 galaxy tower": "2026-12-29"
  },
  "_funde": [
+  {
+   "facts": "1.950 € · 113 m² · 3 Zi.",
+   "label": "Markt 40 B",
+   "source": "365 Makelaardij",
+   "url": "https://365makelaardij.nl/en/wonen/markt-40-b",
+   "verdict": "nein: zu teuer",
+   "when": "29.12. 22:38"
+  },
+  {
+   "facts": "3.250 € · 112 m² · 2 SZ",
+   "label": "Koningsplein 10 P",
+   "source": "365 Makelaardij",
+   "url": "https://365makelaardij.nl/en/wonen/koningsplein-10-p",
+   "verdict": "nein: zu teuer",
+   "when": "29.12. 22:38"
+  },
+  {
+   "facts": "1.750 € · 70 m² · 2 SZ",
+   "label": "Erroll Garnerstraat 123",
+   "source": "Beumer",
+   "url": "https://www.beumer.nl/wonen/object/erroll-garnerstraat-123-utrecht",
+   "verdict": "nein: zu teuer",
+   "when": "29.12. 22:38"
+  },
+  {
+   "facts": "2.245 € · 59 m² · 1 SZ",
+   "label": "Willem Barentszstraat",
+   "source": "Rotsvast",
+   "url": "https://www.rotsvast.nl/en/huren/willem-barentszstraat-utrecht-h01600513",
+   "verdict": "nein: zu teuer, kein Schlafzimmer",
+   "when": "29.12. 22:38"
+  },
+  {
+   "facts": "2.295 € · 75 m² · 1 SZ",
+   "label": "Lauwerecht 161",
+   "source": "Vastgoed Nederland",
+   "url": "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-683974-lauwerecht-161",
+   "verdict": "nein: zu teuer",
+   "when": "29.12. 22:38"
+  },
+  {
+   "facts": "3.495 € · 124 m² · 2 SZ",
+   "label": "Lichtegaard 7bs",
+   "source": "Vastgoed Nederland",
+   "url": "https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-683973-lichtegaard-7bs",
+   "verdict": "nein: zu teuer",
+   "when": "29.12. 22:38"
+  },
   {
    "facts": "1.602 € · 76 m² · 3 SZ",
    "label": "Goudesteinlaan 44",
@@ -2311,8 +2372,8 @@
    "fails": 0
   },
   "Cartesius CAB/Samara": {
-   "empty": 10,
-   "fails": 4
+   "empty": 11,
+   "fails": 0
   },
   "Cartesius Carmen": {
    "empty": 0,
@@ -2323,7 +2384,7 @@
    "fails": 0
   },
   "HouseHunting": {
-   "empty": 2,
+   "empty": 3,
    "fails": 0
   },
   "Interhouse Utrecht": {
@@ -2336,7 +2397,7 @@
   },
   "Makelaardij Stek": {
    "empty": 0,
-   "fails": 4
+   "fails": 5
   },
   "Melvin de Makelaar": {
    "empty": 0,
@@ -2348,7 +2409,7 @@
   },
   "Neubau-Mietprojekte": {
    "empty": 0,
-   "fails": 0
+   "fails": 1
   },
   "Rotsvast": {
    "empty": 0,
