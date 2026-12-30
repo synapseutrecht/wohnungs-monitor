@@ -4,6 +4,14 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 30.12. 14:54 | nein: kein Schlafzimmer | 1.000 € · 30 m² · 1 Zi. | [Nette Studio in Cenrtrum aan het Oudkerkhof te Huur](https://www.vanderhuizen.com/huurwoningen/studio/te-huur/utrecht-1/centrum/nette-studio-in-cenrtrum-utrecht-aan-het-oudkerkhof-te-huur) | Van der Huizen |
+| 30.12. 14:54 | nein: zu teuer | 1.325 € · 50 m² · 2 Zi. | [te Huur 2 Kamer Appartementen in Wittevrouwen te Centrum](https://www.vanderhuizen.com/huurwoningen/appartement-2-kamer/te-huur/utrecht-1/centrum/te-huur-2-kamer-appartementen-in-wittevrouwen-te-utrecht-centrum) | Van der Huizen |
+| 30.12. 14:54 | nein: zu teuer | 2.500 € · 72 m² · 3 SZ | [Donkerstraat](https://www.rotsvast.nl/en/huren/donkerstraat-utrecht-h01602468194) | Rotsvast |
+| 30.12. 14:54 | nein: zu teuer | 1.275 € · 47 m² · 1 SZ | [Nijenoord 109](https://ikwilhuren.nu/object/utrecht-3552as-109-nijenoord-d97f011bbd71af55783589408d1c9f2e) | MVGM ikwilhuren |
+| 30.12. 14:54 | nein: zu teuer | 1.864 € · 83 m² · 2 SZ | [Twellosebeeklaan 539](https://ikwilhuren.nu/object/utrecht-3521ds-539-twellosebeeklaan-9e19c238ce34fb9bf050b75272f6c4af) | MVGM ikwilhuren |
+| 30.12. 14:54 | passt | 1.220 € · 49 m² · 1 SZ | [van Sijpesteijnkade 89](https://ikwilhuren.nu/object/utrecht-3521ah-89-van-sijpesteijnkade-400e904f7e84372b35480c0029f2480d) | MVGM ikwilhuren |
+| 30.12. 14:54 | nein: zu teuer | 1.418 € · 61 m² · 2 SZ | [van Sijpesteijnkade 161](https://ikwilhuren.nu/object/utrecht-3521ah-161-van-sijpesteijnkade-9838b890889bb8a6db59738de738caa4) | MVGM ikwilhuren |
+| 30.12. 14:54 | nein: zu teuer | 2.500 € · 72 m² · 3 SZ | [Donkerstraat 21](https://www.vastgoednederland.nl/huurwoningen/utrecht/woning-684049-donkerstraat-21) | Vastgoed Nederland |
 | 29.12. 22:38 | nein: zu teuer | 1.950 € · 113 m² · 3 Zi. | [Markt 40 B](https://365makelaardij.nl/en/wonen/markt-40-b) | 365 Makelaardij |
 | 29.12. 22:38 | nein: zu teuer | 3.250 € · 112 m² · 2 SZ | [Koningsplein 10 P](https://365makelaardij.nl/en/wonen/koningsplein-10-p) | 365 Makelaardij |
 | 29.12. 22:38 | nein: zu teuer | 1.750 € · 70 m² · 2 SZ | [Erroll Garnerstraat 123](https://www.beumer.nl/wonen/object/erroll-garnerstraat-123-utrecht) | Beumer |
