@@ -4,6 +4,7 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 30.12. 21:37 | nein: zu teuer | 2.995 € · 110 m² · 2 SZ | [Loeff Berchmakerstraat](https://househunting.nl/en/woningaanbod/5487f232-48aa-4bc2-9e94-68c4b6ffef83-loeff-berchmakerstraat-utrecht-2) | HouseHunting |
 | 30.12. 14:54 | nein: kein Schlafzimmer | 1.000 € · 30 m² · 1 Zi. | [Nette Studio in Cenrtrum aan het Oudkerkhof te Huur](https://www.vanderhuizen.com/huurwoningen/studio/te-huur/utrecht-1/centrum/nette-studio-in-cenrtrum-utrecht-aan-het-oudkerkhof-te-huur) | Van der Huizen |
 | 30.12. 14:54 | nein: zu teuer | 1.325 € · 50 m² · 2 Zi. | [te Huur 2 Kamer Appartementen in Wittevrouwen te Centrum](https://www.vanderhuizen.com/huurwoningen/appartement-2-kamer/te-huur/utrecht-1/centrum/te-huur-2-kamer-appartementen-in-wittevrouwen-te-utrecht-centrum) | Van der Huizen |
 | 30.12. 14:54 | nein: zu teuer | 2.500 € · 72 m² · 3 SZ | [Donkerstraat](https://www.rotsvast.nl/en/huren/donkerstraat-utrecht-h01602468194) | Rotsvast |

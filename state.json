@@ -101,6 +101,7 @@
  "HouseHunting": [
   "https://househunting.nl/en/woningaanbod/16ad1216-7b0b-4fe6-91e9-a2a2e32b2366-pahud-de-mortangesdreef-utrecht-2",
   "https://househunting.nl/en/woningaanbod/2be896ef-6827-4df3-88f4-e7c720a18be4-damstraat-utrecht-2",
+  "https://househunting.nl/en/woningaanbod/5487f232-48aa-4bc2-9e94-68c4b6ffef83-loeff-berchmakerstraat-utrecht-2",
   "https://househunting.nl/en/woningaanbod/789c69c7-340b-45f0-a32a-78b14e0426a3-adriaen-van-ostadelaan-utrecht-2",
   "https://househunting.nl/en/woningaanbod/b4202331-7096-4b8b-bc56-92c88007052a-acaciastraat-utrecht-2",
   "https://househunting.nl/en/woningaanbod/d6c08bc4-d2e1-4071-9032-14d4ac8aa9fa-laan-van-chartroise-utrecht-2",
@@ -541,6 +542,7 @@
   "2 acaciastraat": "2026-12-28",
   "2 adriaen ostadelaan": "2026-11-20",
   "2 appartementen centrum wittevrouwen": "2026-12-30",
+  "2 berchmakerstraat loeff": "2026-12-30",
   "2 centrum direct een koestraat lange leuk per": "2026-11-19",
   "2 centrum lokatie op oudegracht ruim top": "2026-12-30",
   "2 centrum mooi oudegracht": "2026-11-23",
@@ -695,6 +697,14 @@
   "9875 galaxy tower": "2026-12-30"
  },
  "_funde": [
+  {
+   "facts": "2.995 € · 110 m² · 2 SZ",
+   "label": "Loeff Berchmakerstraat",
+   "source": "HouseHunting",
+   "url": "https://househunting.nl/en/woningaanbod/5487f232-48aa-4bc2-9e94-68c4b6ffef83-loeff-berchmakerstraat-utrecht-2",
+   "verdict": "nein: zu teuer",
+   "when": "30.12. 21:37"
+  },
   {
    "facts": "1.000 € · 30 m² · 1 Zi.",
    "label": "Nette Studio in Cenrtrum aan het Oudkerkhof te Huur",
@@ -2451,7 +2461,7 @@
   },
   "Cartesius CAB/Samara": {
    "empty": 11,
-   "fails": 2
+   "fails": 3
   },
   "Cartesius Carmen": {
    "empty": 0,
@@ -2462,7 +2472,7 @@
    "fails": 0
   },
   "HouseHunting": {
-   "empty": 5,
+   "empty": 0,
    "fails": 0
   },
   "Interhouse Utrecht": {
@@ -2475,7 +2485,7 @@
   },
   "Makelaardij Stek": {
    "empty": 0,
-   "fails": 7
+   "fails": 8
   },
   "Melvin de Makelaar": {
    "empty": 0,
