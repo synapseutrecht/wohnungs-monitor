@@ -26,6 +26,7 @@
   "https://365makelaardij.nl/en/wonen/markt-40-b",
   "https://365makelaardij.nl/en/wonen/menno-van-coehoornstraat-13",
   "https://365makelaardij.nl/en/wonen/mercuriusweg-105",
+  "https://365makelaardij.nl/en/wonen/schutseplein-19",
   "https://365makelaardij.nl/en/wonen/van-bijnkershoeklaan-84",
   "https://365makelaardij.nl/en/wonen/van-bijnkershoeklaan-94",
   "https://365makelaardij.nl/en/wonen/van-heuven-goedhartlaan-103",
@@ -158,6 +159,7 @@
   "https://ikwilhuren.nu/object/utrecht-3521dv-168-twellosebeeklaan-784f4ad4bd0589a0e336be98698364c0",
   "https://ikwilhuren.nu/object/utrecht-3525ab-89-c-t-goylaan-7e19c4ba33ca35271238a4f61e9733fa",
   "https://ikwilhuren.nu/object/utrecht-3525bt-38-neerlandiakade-f82c50bcac2851f1adde4814c9a6830b",
+  "https://ikwilhuren.nu/object/utrecht-3526vx-571-amerikalaan-9aea40bf62534ffa7f87bfd67fe6e988",
   "https://ikwilhuren.nu/object/utrecht-3526wz-1226-europaplein-e51065b2228798dd911d2d02895764b0",
   "https://ikwilhuren.nu/object/utrecht-3531ck-26-j-kanaalstraat-ede67d462918feee298c091fe210dc50",
   "https://ikwilhuren.nu/object/utrecht-3531ck-30-b-kanaalstraat-f48d7ffd26a9b28c63a7b0a7bd7c2013",
@@ -328,6 +330,7 @@
   "https://www.vanderhuizen.com/huurwoningen/studio/te-huur/utrecht-1/centrum/studio-te-huur-op-een-a-locatie-aan-de-wittevrouwensingel-te-utrecht",
   "https://www.vanderhuizen.com/huurwoningen/studio/te-huur/utrecht-1/nette-studio-te-huur-nabij-wilhelminapark-2",
   "https://www.vanderhuizen.com/huurwoningen/studio/te-huur/utrecht-1/studio-te-huur-aan-amsterdamsestraatweg-te-utrecht",
+  "https://www.vanderhuizen.com/huurwoningen/studio/te-huur/utrecht-1/te-huur-een-leuke-studio-gelegen-aan-de-rapenburchdreef-te-utrecht-2",
   "https://www.vanderhuizen.com/huurwoningen/studio/te-huur/utrecht-1/te-huur-voor-2-studenten-leuke-studio-gelegen-aan-de-rapenburchdreef-te-utrecht"
  ],
  "Vastgoed Nederland": [
@@ -517,6 +520,7 @@
   "181 2 eerste muntmeesterslaan": "2026-12-31",
   "189 sijpesteijnkade": "2026-12-21",
   "19 386 oudenoord": "2026-11-23",
+  "19 schutseplein": "2026-12-31",
   "191 rachmaninoffplantsoen": "2026-12-03",
   "1915 25 dwarsligger": "2026-12-31",
   "1917 2 25 daalsedijk e": "2026-12-03",
@@ -651,6 +655,7 @@
   "55 eerste westerparklaan": "2026-12-06",
   "55 erroll garnerstraat": "2026-12-31",
   "57 korenschoofstraat": "2026-12-24",
+  "571 amerikalaan": "2026-12-31",
   "59 achter clarenburg": "2026-12-31",
   "59 eelderdiephof": "2026-11-27",
   "60 korenschoofstraat": "2026-12-24",
@@ -694,9 +699,25 @@
   "94 bijnkershoeklaan": "2026-12-18",
   "94 rijndreef vader": "2026-11-26",
   "97 eelderdiephof": "2026-12-04",
-  "9875 galaxy tower": "2026-12-30"
+  "9875 galaxy tower": "2026-12-31"
  },
  "_funde": [
+  {
+   "facts": "671 € · 46 m² · 2 Zi.",
+   "label": "Schutseplein 19",
+   "source": "365 Makelaardij",
+   "url": "https://365makelaardij.nl/en/wonen/schutseplein-19",
+   "verdict": "passt",
+   "when": "31.12. 15:08"
+  },
+  {
+   "facts": "1.948 € · 132 m² · 3 SZ",
+   "label": "Amerikalaan 571",
+   "source": "MVGM ikwilhuren",
+   "url": "https://ikwilhuren.nu/object/utrecht-3526vx-571-amerikalaan-9aea40bf62534ffa7f87bfd67fe6e988",
+   "verdict": "nein: zu teuer",
+   "when": "31.12. 15:07"
+  },
   {
    "facts": "2.995 € · 110 m² · 2 SZ",
    "label": "Loeff Berchmakerstraat",
@@ -2461,7 +2482,7 @@
   },
   "Cartesius CAB/Samara": {
    "empty": 12,
-   "fails": 0
+   "fails": 1
   },
   "Cartesius Carmen": {
    "empty": 0,
@@ -2485,7 +2506,7 @@
   },
   "Makelaardij Stek": {
    "empty": 0,
-   "fails": 0
+   "fails": 1
   },
   "Melvin de Makelaar": {
    "empty": 0,
@@ -2497,7 +2518,7 @@
   },
   "Neubau-Mietprojekte": {
    "empty": 0,
-   "fails": 1
+   "fails": 0
   },
   "Rotsvast": {
    "empty": 0,
