@@ -4,6 +4,7 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 31.12. 21:55 | nein: zu teuer | 1.650 € · 66 m² · 2 SZ | [Eerste Muntmeesterslaan 151](https://www.beumer.nl/wonen/object/eerste-muntmeesterslaan-151-utrecht) | Beumer |
 | 31.12. 15:08 | passt | 671 € · 46 m² · 2 Zi. | [Schutseplein 19](https://365makelaardij.nl/en/wonen/schutseplein-19) | 365 Makelaardij |
 | 31.12. 15:07 | nein: zu teuer | 1.948 € · 132 m² · 3 SZ | [Amerikalaan 571](https://ikwilhuren.nu/object/utrecht-3526vx-571-amerikalaan-9aea40bf62534ffa7f87bfd67fe6e988) | MVGM ikwilhuren |
 | 30.12. 21:37 | nein: zu teuer | 2.995 € · 110 m² · 2 SZ | [Loeff Berchmakerstraat](https://househunting.nl/en/woningaanbod/5487f232-48aa-4bc2-9e94-68c4b6ffef83-loeff-berchmakerstraat-utrecht-2) | HouseHunting |

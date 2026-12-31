@@ -62,6 +62,7 @@
  "Beumer": [
   "https://www.beumer.nl/wonen/object/eerste-muntmeesterslaan-121-utrecht",
   "https://www.beumer.nl/wonen/object/eerste-muntmeesterslaan-145-utrecht",
+  "https://www.beumer.nl/wonen/object/eerste-muntmeesterslaan-151-utrecht",
   "https://www.beumer.nl/wonen/object/eerste-muntmeesterslaan-181-utrecht-2",
   "https://www.beumer.nl/wonen/object/erroll-garnerstraat-105-utrecht",
   "https://www.beumer.nl/wonen/object/erroll-garnerstraat-123-utrecht",
@@ -508,6 +509,7 @@
   "133 jan wolkerssingel": "2026-12-04",
   "145 eerste muntmeesterslaan": "2026-12-31",
   "149 c helmichstraat werner": "2026-11-25",
+  "151 eerste muntmeesterslaan": "2026-12-31",
   "153 korenschoofstraat": "2026-12-15",
   "161 lauwerecht": "2026-12-31",
   "161 sijpesteijnkade": "2026-12-31",
@@ -702,6 +704,14 @@
   "9875 galaxy tower": "2026-12-31"
  },
  "_funde": [
+  {
+   "facts": "1.650 € · 66 m² · 2 SZ",
+   "label": "Eerste Muntmeesterslaan 151",
+   "source": "Beumer",
+   "url": "https://www.beumer.nl/wonen/object/eerste-muntmeesterslaan-151-utrecht",
+   "verdict": "nein: zu teuer",
+   "when": "31.12. 21:55"
+  },
   {
    "facts": "671 € · 46 m² · 2 Zi.",
    "label": "Schutseplein 19",
@@ -2482,7 +2492,7 @@
   },
   "Cartesius CAB/Samara": {
    "empty": 12,
-   "fails": 1
+   "fails": 2
   },
   "Cartesius Carmen": {
    "empty": 0,
@@ -2506,7 +2516,7 @@
   },
   "Makelaardij Stek": {
    "empty": 0,
-   "fails": 1
+   "fails": 2
   },
   "Melvin de Makelaar": {
    "empty": 0,
