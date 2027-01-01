@@ -4,6 +4,7 @@ Automatisch erzeugt. Kriterien: Kaltmiete bis 1231 €, mindestens 1 Schlafzimme
 
 | Gefunden | Urteil | Miete · Fläche · Zimmer | Wohnung | Quelle |
 | --- | --- | --- | --- | --- |
+| 01.01. 15:45 | Projekt | – | [€ 1535](https://www.vesteda.com/en/utrecht-houses-for-rent) | Vesteda Utrecht |
 | 31.12. 21:55 | nein: zu teuer | 1.650 € · 66 m² · 2 SZ | [Eerste Muntmeesterslaan 151](https://www.beumer.nl/wonen/object/eerste-muntmeesterslaan-151-utrecht) | Beumer |
 | 31.12. 15:08 | passt | 671 € · 46 m² · 2 Zi. | [Schutseplein 19](https://365makelaardij.nl/en/wonen/schutseplein-19) | 365 Makelaardij |
 | 31.12. 15:07 | nein: zu teuer | 1.948 € · 132 m² · 3 SZ | [Amerikalaan 571](https://ikwilhuren.nu/object/utrecht-3526vx-571-amerikalaan-9aea40bf62534ffa7f87bfd67fe6e988) | MVGM ikwilhuren |

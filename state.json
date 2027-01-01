@@ -415,6 +415,7 @@
   "You have not added any houses to subscribe too. Log in at Huren bij Vesteda to view earlier subscriptions",
   "€ 1415",
   "€ 1415 - € 1535",
+  "€ 1535",
   "€ 1680",
   "€ 1730",
   "€ 1730 - € 1805",
@@ -701,9 +702,17 @@
   "94 bijnkershoeklaan": "2026-12-18",
   "94 rijndreef vader": "2026-11-26",
   "97 eelderdiephof": "2026-12-04",
-  "9875 galaxy tower": "2026-12-31"
+  "9875 galaxy tower": "2027-01-01"
  },
  "_funde": [
+  {
+   "facts": "–",
+   "label": "€ 1535",
+   "source": "Vesteda Utrecht",
+   "url": "https://www.vesteda.com/en/utrecht-houses-for-rent",
+   "verdict": "Projekt",
+   "when": "01.01. 15:45"
+  },
   {
    "facts": "1.650 € · 66 m² · 2 SZ",
    "label": "Eerste Muntmeesterslaan 151",
@@ -2492,7 +2501,7 @@
   },
   "Cartesius CAB/Samara": {
    "empty": 13,
-   "fails": 0
+   "fails": 1
   },
   "Cartesius Carmen": {
    "empty": 0,
@@ -2516,7 +2525,7 @@
   },
   "Makelaardij Stek": {
    "empty": 0,
-   "fails": 3
+   "fails": 4
   },
   "Melvin de Makelaar": {
    "empty": 0,
@@ -2528,7 +2537,7 @@
   },
   "Neubau-Mietprojekte": {
    "empty": 0,
-   "fails": 1
+   "fails": 0
   },
   "Rotsvast": {
    "empty": 0,
